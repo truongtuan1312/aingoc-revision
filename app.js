@@ -966,6 +966,736 @@ const NEW_BANK = {
 }
 ;
 
+const GIA_THE_PHAN_BON_BANK = {
+  "id": "gia-the-trong-cay-va-phan-bon",
+  "title": "Bài 5: Giá thể trồng cây và Bài 7: Phân bón",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Giá thể trồng cây là gì?",
+      "options": {
+        "A": "Phần đất ở ngoài vườn dùng để trồng cây",
+        "B": "Vật liệu để trồng cây, có khả năng giữ nước, có độ thoáng, tạo môi trường thuận lợi cho hạt nảy mầm và bộ rễ phát triển",
+        "C": "Sản phẩm cung cấp chất dinh dưỡng đạm, lân, kali cho cây",
+        "D": "Thuốc bảo vệ thực vật dùng phòng trừ sâu bệnh"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 2,
+      "question": "Lợi ích của việc dùng giá thể trồng cây là:",
+      "options": {
+        "A": "Cây không cần tưới nước",
+        "B": "Cây không cần dinh dưỡng",
+        "C": "Cây khoẻ, sinh trưởng và phát triển tốt, sạch bệnh, tạo ra nông sản sạch và an toàn",
+        "D": "Cây không cần ánh sáng"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 3,
+      "question": "Giá thể trồng cây được chia thành hai nhóm là:",
+      "options": {
+        "A": "Giá thể rắn và giá thể lỏng",
+        "B": "Giá thể nhân tạo và giá thể tự nhiên",
+        "C": "Giá thể đất và giá thể nước",
+        "D": "Giá thể hữu cơ tự nhiên và giá thể trơ cứng"
+      },
+      "answer": "D",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 4,
+      "question": "Nhóm giá thể hữu cơ tự nhiên gồm:",
+      "options": {
+        "A": "Perlite, gốm",
+        "B": "Than bùn, mùn cưa, trấu hun, xơ dừa",
+        "C": "Perlite, xơ dừa",
+        "D": "Gốm, trấu hun"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 5,
+      "question": "Nhóm giá thể trơ cứng gồm:",
+      "options": {
+        "A": "Perlite, gốm",
+        "B": "Than bùn, perlite",
+        "C": "Mùn cưa, gốm",
+        "D": "Xơ dừa, trấu hun"
+      },
+      "answer": "A",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 6,
+      "question": "Giá thể than bùn được tạo ra từ:",
+      "options": {
+        "A": "Vỏ dừa được làm nhỏ",
+        "B": "Đá perlite xay nhỏ và nung",
+        "C": "Xác các loại thực vật khác nhau, thuỷ phân trong điều kiện kị khí",
+        "D": "Vỏ trấu đốt trong điều kiện kị khí"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 7,
+      "question": "Ưu điểm của giá thể than bùn là:",
+      "options": {
+        "A": "Giàu dinh dưỡng, không cần bón thêm phân",
+        "B": "Không giữ ẩm nhưng thoát nước nhanh",
+        "C": "Nặng, đặc, bền theo thời gian",
+        "D": "Xốp, nhẹ, thoáng khí, giữ ẩm tốt; giữ chất dinh dưỡng không bị rửa trôi sau mỗi lần tưới"
+      },
+      "answer": "D",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 8,
+      "question": "Nhược điểm của giá thể than bùn là:",
+      "options": {
+        "A": "Hàm lượng các chất dinh dưỡng thiết yếu thấp nên khi sử dụng cần bổ sung thêm",
+        "B": "Giữ ẩm kém",
+        "C": "Chứa nhiều tanin, lignin",
+        "D": "Chứa nhiều nhôm làm giảm pH"
+      },
+      "answer": "A",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 9,
+      "question": "Giá thể mùn cưa được tạo ra từ:",
+      "options": {
+        "A": "Vỏ dừa",
+        "B": "Mùn cưa trong quá trình sản xuất và chế biến gỗ",
+        "C": "Vỏ trấu đem đốt",
+        "D": "Đất sét và đất phù sa"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 10,
+      "question": "Để sản xuất giá thể mùn cưa, mùn cưa được ủ với:",
+      "options": {
+        "A": "Phân hoá học",
+        "B": "Vôi bột",
+        "C": "Chế phẩm vi sinh vật (phân giải cellulose, ức chế mầm bệnh)",
+        "D": "Thuốc trừ sâu"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 11,
+      "question": "Nhược điểm của giá thể mùn cưa là:",
+      "options": {
+        "A": "Chứa nhiều tanin gây nghẽn rễ",
+        "B": "Chứa nhiều nhôm làm giảm pH",
+        "C": "Không giữ nước",
+        "D": "Chủ yếu là cellulose nên có độ thoáng khí thấp, giữ ẩm không đều"
+      },
+      "answer": "D",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 12,
+      "question": "Ưu điểm của giá thể mùn cưa là:",
+      "options": {
+        "A": "Phân huỷ thành chất hữu cơ giúp đất tơi xốp, ổn định nhiệt, cung cấp dinh dưỡng cho cây thông qua biến đổi của vi sinh vật",
+        "B": "Không bị phân huỷ theo thời gian",
+        "C": "Có hàm lượng kali rất lớn",
+        "D": "Là nguyên liệu không tái tạo được"
+      },
+      "answer": "A",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 13,
+      "question": "Giá thể trấu hun được tạo bởi:",
+      "options": {
+        "A": "Nung đất sét ở nhiệt độ cao",
+        "B": "Quá trình đốt vỏ trấu của hạt thóc trong điều kiện kị khí",
+        "C": "Xay đá perlite thành bột",
+        "D": "Xử lí vỏ dừa với chế phẩm vi sinh"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 14,
+      "question": "Giá thể trấu hun có hàm lượng chất nào lớn giúp cây cứng cáp, chống rét tốt?",
+      "options": {
+        "A": "Đạm",
+        "B": "Nhôm",
+        "C": "Kali",
+        "D": "Tanin"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 15,
+      "question": "Nhược điểm của giá thể trấu hun là:",
+      "options": {
+        "A": "Chứa nhiều nấm bệnh và vi khuẩn",
+        "B": "Giữ nước kém",
+        "C": "Có hại cho môi trường",
+        "D": "Dinh dưỡng kém, hấp thụ nhiệt lớn nên không tốt cho cây trồng trong điều kiện thời tiết nắng nóng"
+      },
+      "answer": "D",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 16,
+      "question": "Giá thể xơ dừa được tạo ra từ vỏ dừa, vỏ dừa được xử lí như thế nào?",
+      "options": {
+        "A": "Nghiền, nặn thành viên và nung ở nhiệt độ cao",
+        "B": "Làm nhỏ, loại bỏ các chất độc hại với cây trồng và xử lí với chế phẩm vi sinh vật",
+        "C": "Đốt trong điều kiện kị khí",
+        "D": "Thuỷ phân trong điều kiện kị khí"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 17,
+      "question": "Nhược điểm của giá thể xơ dừa là:",
+      "options": {
+        "A": "Thường chứa tanin, lignin khó phân huỷ nên gây nghẽn quá trình hút dinh dưỡng và nước của rễ cây",
+        "B": "Hấp thụ nhiệt lớn",
+        "C": "Giữ nước kém, khô nhanh",
+        "D": "Chứa nhiều nhôm"
+      },
+      "answer": "A",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 18,
+      "question": "Ưu điểm của giá thể xơ dừa là:",
+      "options": {
+        "A": "Nặng, bền, tái sử dụng nhiều lần",
+        "B": "Chứa nhiều khoáng chất, chủ yếu là SiO₂",
+        "C": "Nhẹ, tơi, xốp, thoáng khí; giữ và duy trì độ ẩm tốt, thoát nước nhanh",
+        "D": "Có hàm lượng kali rất lớn"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 19,
+      "question": "Giá thể perlite được tạo ra bằng cách:",
+      "options": {
+        "A": "Nghiền, nặn đất sét thành viên rồi nung",
+        "B": "Đốt vỏ trấu trong điều kiện kị khí",
+        "C": "Làm nhỏ vỏ dừa và xử lí vi sinh",
+        "D": "Xay, nghiền nhỏ đá perlite trong tự nhiên và nung ở nhiệt độ cao"
+      },
+      "answer": "D",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 20,
+      "question": "Giá thể perlite có màu trắng, xốp, nhẹ, ngậm nước, thành phần khoáng chất chủ yếu là:",
+      "options": {
+        "A": "CaCO₃",
+        "B": "SiO₂",
+        "C": "NaCl",
+        "D": "Fe₂O₃"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 21,
+      "question": "Nhược điểm của giá thể perlite là:",
+      "options": {
+        "A": "Chứa nhiều tanin",
+        "B": "Không thoáng khí",
+        "C": "Chứa nhiều nhôm, một phần nhôm giải phóng ra ngoài làm độ pH giảm",
+        "D": "Không bền về tính chất vật lí"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 22,
+      "question": "Giá thể gốm được sản xuất từ:",
+      "options": {
+        "A": "Đất sét, đất phù sa, một số phụ phẩm nông nghiệp (trấu, lõi ngô,…) bằng cách nghiền, nặn thành viên và nung ở nhiệt độ cao",
+        "B": "Xác thực vật thuỷ phân trong điều kiện kị khí",
+        "C": "Mùn cưa ủ với chế phẩm vi sinh",
+        "D": "Đá perlite xay nhỏ"
+      },
+      "answer": "A",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 23,
+      "question": "Nhược điểm của giá thể gốm là:",
+      "options": {
+        "A": "Giữ nước quá nhiều",
+        "B": "Chứa nhiều chất dinh dưỡng",
+        "C": "Dễ bị phân huỷ",
+        "D": "Không giữ nước, khô nhanh, không chứa chất dinh dưỡng; đất sét là nguyên liệu không tái tạo được"
+      },
+      "answer": "D",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 24,
+      "question": "Đặc điểm nào sau đây KHÔNG phải của giá thể gốm?",
+      "options": {
+        "A": "Có thể tái sử dụng nhiều lần",
+        "B": "Trung tính, độ bền cao",
+        "C": "Giữ nước tốt, giàu chất dinh dưỡng",
+        "D": "Hạn chế được sâu, bệnh và cỏ dại"
+      },
+      "answer": "C",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 25,
+      "question": "Giá thể gốm thích hợp để trồng:",
+      "options": {
+        "A": "Cây gieo hạt đại trà ngoài đồng",
+        "B": "Cây trong chậu, cây cảnh trưng bày ở nơi công cộng, cây trang trí nội thất",
+        "C": "Lúa nước",
+        "D": "Các loại cây cần giữ độ ẩm rất cao"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY"
+    },
+    {
+      "id": 26,
+      "question": "Trong các giá thể: than bùn, mùn cưa, trấu hun, xơ dừa, perlite, gốm; có bao nhiêu giá thể thuộc nhóm hữu cơ tự nhiên?",
+      "options": {
+        "A": "3",
+        "B": "4",
+        "C": "5",
+        "D": "6"
+      },
+      "answer": "B",
+      "category": "GIÁ THỂ TRỒNG CÂY",
+      "explanation": "Nhóm hữu cơ tự nhiên gồm 4 giá thể: than bùn, mùn cưa, trấu hun, xơ dừa. Perlite và gốm thuộc nhóm trơ cứng."
+    },
+    {
+      "id": 27,
+      "question": "Phân bón là:",
+      "options": {
+        "A": "Thuốc diệt cỏ dùng trong nông nghiệp",
+        "B": "Vật liệu dùng để trồng cây",
+        "C": "Sản phẩm có chức năng cung cấp chất dinh dưỡng hoặc có tác dụng cải tạo đất để làm tăng năng suất, chất lượng cho cây trồng",
+        "D": "Chất kích thích làm cây ra hoa"
+      },
+      "answer": "C",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 28,
+      "question": "Các chất dinh dưỡng chính có trong phân bón là:",
+      "options": {
+        "A": "Đạm (N), lân (P), kali (K)",
+        "B": "Canxi, magie, lưu huỳnh",
+        "C": "Sắt, kẽm, đồng",
+        "D": "Cacbon, hiđro, oxi"
+      },
+      "answer": "A",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 29,
+      "question": "Đâu KHÔNG phải là vai trò của phân bón?",
+      "options": {
+        "A": "Giúp cây trồng sinh trưởng và phát triển tốt",
+        "B": "Nâng cao năng suất và chất lượng nông sản",
+        "C": "Cải tạo đất",
+        "D": "Tiêu diệt hoàn toàn sâu bệnh hại"
+      },
+      "answer": "D",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 30,
+      "question": "Phân bón hoá học là loại phân bón:",
+      "options": {
+        "A": "Được vùi vào đất từ các chất hữu cơ",
+        "B": "Được sản xuất theo quy trình công nghiệp, có sử dụng một số nguyên liệu tự nhiên hoặc tổng hợp",
+        "C": "Có chứa các chủng vi sinh vật sống",
+        "D": "Được làm từ phân chuồng đã ủ"
+      },
+      "answer": "B",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 31,
+      "question": "Phân bón hoá học gồm các loại chính là:",
+      "options": {
+        "A": "Phân chuồng, phân xanh",
+        "B": "Phân vi sinh, phân hữu cơ",
+        "C": "Phân đạm, phân lân, phân kali, phân hỗn hợp, phân vi lượng",
+        "D": "Than bùn, phân rác"
+      },
+      "answer": "C",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 32,
+      "question": "Phân urea chứa khoảng bao nhiêu phần trăm đạm?",
+      "options": {
+        "A": "20,8%",
+        "B": "21%",
+        "C": "15%",
+        "D": "46%"
+      },
+      "answer": "D",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 33,
+      "question": "Phân KCl (potassium chloride) chứa từ:",
+      "options": {
+        "A": "46% đạm",
+        "B": "58% đến 62% K₂O",
+        "C": "15% đến 21% P₂O₅",
+        "D": "20,8% đến 21% đạm"
+      },
+      "answer": "B",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 34,
+      "question": "Phân lân nung chảy chứa từ:",
+      "options": {
+        "A": "46% đạm",
+        "B": "58% đến 62% K₂O",
+        "C": "15% đến 21% P₂O₅",
+        "D": "20,8% đến 21% đạm"
+      },
+      "answer": "C",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 35,
+      "question": "Đặc điểm nào sau đây đúng với phân bón hoá học?",
+      "options": {
+        "A": "Phần lớn dễ hoà tan trong nước (trừ phân lân) nên cây dễ hấp thụ và cho hiệu quả nhanh",
+        "B": "Hiệu quả chậm, phải qua quá trình khoáng hoá",
+        "C": "Chứa các chủng vi sinh vật sống",
+        "D": "Hàm lượng chất dinh dưỡng thấp, thành phần không ổn định"
+      },
+      "answer": "A",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 36,
+      "question": "Bón nhiều phân bón hoá học, bón liên tục nhiều năm sẽ:",
+      "options": {
+        "A": "Tăng độ phì nhiêu cho đất",
+        "B": "Làm đất tơi xốp hơn",
+        "C": "Dễ làm đất hoá chua, gây hại hệ sinh vật đất, làm tồn dư phân bón trong nông sản",
+        "D": "Cải tạo đất, tốt cho sức khoẻ con người"
+      },
+      "answer": "C",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 37,
+      "question": "Loại nào sau đây là phân bón hữu cơ?",
+      "options": {
+        "A": "Urea",
+        "B": "KCl",
+        "C": "Phân hỗn hợp NPK",
+        "D": "Phân chuồng"
+      },
+      "answer": "D",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 38,
+      "question": "Đặc điểm cơ bản của phân bón hữu cơ là:",
+      "options": {
+        "A": "Hiệu quả nhanh, hàm lượng dinh dưỡng rất cao",
+        "B": "Chỉ chứa nguyên tố đạm",
+        "C": "Chứa nhiều nguyên tố dinh dưỡng từ đa lượng đến vi lượng nhưng thành phần, tỉ lệ không ổn định, hàm lượng thấp",
+        "D": "Chứa các chủng vi sinh vật sống"
+      },
+      "answer": "C",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 39,
+      "question": "Ví dụ nào minh hoạ đúng hàm lượng dinh dưỡng thấp của phân bón hữu cơ?",
+      "options": {
+        "A": "Phân lợn chứa khoảng trên 80% nước; đạm, lân, kali mỗi loại khoảng dưới 1%",
+        "B": "Phân lợn chứa 46% đạm",
+        "C": "Phân lợn chứa 58–62% K₂O",
+        "D": "Phân lợn chứa 15–21% P₂O₅"
+      },
+      "answer": "A",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 40,
+      "question": "Vì sao phân bón hữu cơ có hiệu quả chậm?",
+      "options": {
+        "A": "Vì phân tan rất nhanh trong nước",
+        "B": "Vì cây không sử dụng ngay được mà phải qua quá trình khoáng hoá, các vi sinh vật chuyển hoá thành chất khoáng thì cây mới sử dụng được",
+        "C": "Vì chứa quá nhiều đạm",
+        "D": "Vì không chứa chất dinh dưỡng"
+      },
+      "answer": "B",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 41,
+      "question": "Bón phân hữu cơ liên tục nhiều năm sẽ:",
+      "options": {
+        "A": "Làm đất hoá chua",
+        "B": "Làm đất chai cứng",
+        "C": "Làm tồn dư độc tố trong đất",
+        "D": "Không làm hại đất mà còn tăng độ phì nhiêu và độ tơi xốp cho đất"
+      },
+      "answer": "D",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 42,
+      "question": "Phân bón vi sinh là loại phân bón:",
+      "options": {
+        "A": "Có chứa một hoặc nhiều chủng vi sinh vật sống như vi sinh vật cố định đạm, vi sinh vật chuyển hoá lân hoặc vi sinh vật phân giải chất hữu cơ",
+        "B": "Chỉ chứa chất vô cơ sản xuất công nghiệp",
+        "C": "Làm từ rác thải hữu cơ ủ mục",
+        "D": "Làm từ than bùn"
+      },
+      "answer": "A",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 43,
+      "question": "Vi sinh vật có trong phân bón vi sinh gồm:",
+      "options": {
+        "A": "Vi sinh vật gây bệnh",
+        "B": "Nấm độc",
+        "C": "Vi sinh vật cố định đạm, chuyển hoá lân, phân giải chất hữu cơ",
+        "D": "Virus gây hại cây trồng"
+      },
+      "answer": "C",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 44,
+      "question": "Vì sao phân bón vi sinh thường có thời gian sử dụng ngắn?",
+      "options": {
+        "A": "Vì chứa nhiều đạm",
+        "B": "Vì dễ cháy nổ",
+        "C": "Vì chứa hoá chất độc hại",
+        "D": "Vì khả năng sống và thời gian tồn tại của vi sinh vật có giới hạn, phụ thuộc vào điều kiện ngoại cảnh"
+      },
+      "answer": "D",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 45,
+      "question": "Đặc điểm nào sau đây đúng với phân bón vi sinh?",
+      "options": {
+        "A": "Mỗi loại chỉ thích hợp với một hoặc một nhóm cây trồng nhất định; an toàn cho con người, vật nuôi, cây trồng và môi trường",
+        "B": "Thích hợp với mọi loại cây trồng",
+        "C": "Dễ làm đất hoá chua",
+        "D": "Hiệu quả nhanh nhất vì hàm lượng đạm rất cao"
+      },
+      "answer": "A",
+      "category": "PHÂN BÓN"
+    },
+    {
+      "id": 46,
+      "question": "Bạn An cần giá thể để gieo hạt: nhẹ, tơi xốp, thoáng khí, giữ ẩm tốt, thoát nước nhanh và kích thích nảy mầm. Nên chọn giá thể nào?",
+      "options": {
+        "A": "Gốm",
+        "B": "Mùn cưa chưa xử lí",
+        "C": "Xơ dừa đã xử lí",
+        "D": "Đá cuội"
+      },
+      "answer": "C",
+      "category": "VẬN DỤNG",
+      "explanation": "Xơ dừa nhẹ, tơi xốp, giữ ẩm tốt, thoát nước nhanh, kích thích nảy mầm."
+    },
+    {
+      "id": 47,
+      "question": "Gia đình bạn Bình muốn trồng cây trên sân thượng của nhà cao tầng, cần giá thể nhẹ, giữ nước và cân bằng nhiệt độ. Giá thể phù hợp là:",
+      "options": {
+        "A": "Perlite",
+        "B": "Đất thịt nặng",
+        "C": "Sỏi đá",
+        "D": "Cát"
+      },
+      "answer": "A",
+      "category": "VẬN DỤNG",
+      "explanation": "Perlite nhẹ, giữ nước, cân bằng nhiệt độ nên hợp trồng cây trên tầng thượng."
+    },
+    {
+      "id": 48,
+      "question": "Vào mùa nắng nóng, người trồng thấy cây trồng trong giá thể trấu hun phát triển kém. Nguyên nhân chính là:",
+      "options": {
+        "A": "Trấu hun chứa nhiều nấm bệnh",
+        "B": "Trấu hun hấp thụ nhiệt lớn và dinh dưỡng kém",
+        "C": "Trấu hun không giữ được kali",
+        "D": "Trấu hun làm giảm pH"
+      },
+      "answer": "B",
+      "category": "VẬN DỤNG",
+      "explanation": "Trấu hun dinh dưỡng kém, hấp thụ nhiệt lớn nên không tốt khi nắng nóng."
+    },
+    {
+      "id": 49,
+      "question": "Cô Lan muốn trồng cây cảnh trong chậu ở phòng khách, yêu cầu giá thể sạch, bền, có thể tái sử dụng nhiều lần, không gây ô nhiễm. Cô nên chọn:",
+      "options": {
+        "A": "Than bùn",
+        "B": "Mùn cưa",
+        "C": "Trấu hun",
+        "D": "Gốm"
+      },
+      "answer": "D",
+      "category": "VẬN DỤNG",
+      "explanation": "Gốm sạch, bền, trung tính, tái sử dụng nhiều lần, hợp cây cảnh trong nhà."
+    },
+    {
+      "id": 50,
+      "question": "Một người trồng rau chỉ dùng 100% than bùn, sau vài tuần cây còi cọc, lá vàng. Cách xử lí hợp lí là:",
+      "options": {
+        "A": "Không cần làm gì thêm",
+        "B": "Giảm lượng nước tưới xuống tối thiểu",
+        "C": "Bổ sung thêm một số chất dinh dưỡng thiết yếu cho cây",
+        "D": "Che kín không cho cây thấy ánh sáng"
+      },
+      "answer": "C",
+      "category": "VẬN DỤNG",
+      "explanation": "Than bùn có hàm lượng dinh dưỡng thiết yếu thấp nên phải bổ sung."
+    },
+    {
+      "id": 51,
+      "question": "Một vườn dùng giá thể perlite lâu ngày, người trồng đo thấy độ pH giảm dần. Người trồng nên:",
+      "options": {
+        "A": "Theo dõi và điều chỉnh độ pH vì nhôm trong perlite giải phóng ra làm pH giảm",
+        "B": "Bỏ qua vì perlite luôn giữ pH không đổi",
+        "C": "Thay perlite bằng mùn cưa chưa xử lí",
+        "D": "Tăng lượng nước tưới gấp đôi"
+      },
+      "answer": "A",
+      "category": "VẬN DỤNG",
+      "explanation": "Perlite chứa nhiều nhôm, một phần giải phóng ra ngoài làm độ pH giảm."
+    },
+    {
+      "id": 52,
+      "question": "Một nông dân bón 50 kg phân urea (chứa 46% đạm). Lượng đạm nguyên chất trong 50 kg urea là:",
+      "options": {
+        "A": "46 kg",
+        "B": "23 kg",
+        "C": "2,3 kg",
+        "D": "92 kg"
+      },
+      "answer": "B",
+      "category": "VẬN DỤNG",
+      "explanation": "50 × 46% = 23 kg."
+    },
+    {
+      "id": 53,
+      "question": "Một bao 200 kg phân KCl chứa 60% K₂O. Lượng K₂O trong bao phân là:",
+      "options": {
+        "A": "60 kg",
+        "B": "100 kg",
+        "C": "120 kg",
+        "D": "160 kg"
+      },
+      "answer": "C",
+      "category": "VẬN DỤNG",
+      "explanation": "200 × 60% = 120 kg."
+    },
+    {
+      "id": 54,
+      "question": "Một xe chở 100 kg phân lợn tươi chứa khoảng trên 80% nước. Lượng nước tối thiểu trong 100 kg phân này khoảng:",
+      "options": {
+        "A": "8 kg",
+        "B": "80 kg",
+        "C": "20 kg",
+        "D": "100 kg"
+      },
+      "answer": "B",
+      "category": "VẬN DỤNG",
+      "explanation": "100 × 80% = 80 kg nước (tối thiểu)."
+    },
+    {
+      "id": 55,
+      "question": "Gia đình bác Hai bón urea liên tục nhiều năm, đất ngày càng chua. Biện pháp hợp lí nhất là:",
+      "options": {
+        "A": "Tăng gấp đôi lượng urea",
+        "B": "Chỉ bón thêm phân kali",
+        "C": "Ngừng tưới nước",
+        "D": "Giảm phân hoá học, kết hợp bón phân hữu cơ và phân vi sinh"
+      },
+      "answer": "D",
+      "category": "VẬN DỤNG",
+      "explanation": "Bón nhiều phân hoá học liên tục làm đất chua; phân hữu cơ và vi sinh không làm hại đất mà còn cải tạo đất."
+    },
+    {
+      "id": 56,
+      "question": "Ruộng rau bị thiếu đạm, cần cây phục hồi nhanh. Nên bón loại phân nào?",
+      "options": {
+        "A": "Phân đạm hoá học (dễ hoà tan, cây hấp thụ nhanh)",
+        "B": "Phân chuồng chưa ủ",
+        "C": "Phân vi sinh đã quá hạn",
+        "D": "Mùn cưa"
+      },
+      "answer": "A",
+      "category": "VẬN DỤNG",
+      "explanation": "Phân hoá học phần lớn dễ hoà tan trong nước nên cây hấp thụ nhanh, cho hiệu quả nhanh."
+    },
+    {
+      "id": 57,
+      "question": "Vì sao khi dùng phân chuồng người ta thường bón lót trước khi gieo trồng một thời gian?",
+      "options": {
+        "A": "Vì phân chuồng chứa 46% đạm",
+        "B": "Vì phân chuồng hoà tan rất nhanh trong nước",
+        "C": "Vì phân chuồng có hiệu quả chậm, cần thời gian khoáng hoá nhờ vi sinh vật thì cây mới sử dụng được",
+        "D": "Vì phân chuồng làm đất chua"
+      },
+      "answer": "C",
+      "category": "VẬN DỤNG",
+      "explanation": "Phân hữu cơ phải qua quá trình khoáng hoá nên hiệu quả chậm."
+    },
+    {
+      "id": 58,
+      "question": "Một cửa hàng để phân bón vi sinh quá hạn sử dụng trong kho nóng. Điều gì có thể xảy ra?",
+      "options": {
+        "A": "Hiệu quả của phân tăng lên",
+        "B": "Vi sinh vật có thể chết, phân mất hiệu lực",
+        "C": "Phân chuyển thành urea",
+        "D": "Phân không thay đổi gì"
+      },
+      "answer": "B",
+      "category": "VẬN DỤNG",
+      "explanation": "Vi sinh vật sống có thời gian tồn tại giới hạn, phụ thuộc điều kiện ngoại cảnh."
+    },
+    {
+      "id": 59,
+      "question": "Một trang trại muốn trồng rau an toàn, cải tạo đất lâu dài mà không để tồn dư hoá chất. Phương án phù hợp nhất là:",
+      "options": {
+        "A": "Chỉ dùng phân hoá học liều cao",
+        "B": "Chỉ bón KCl",
+        "C": "Chỉ bón đạm",
+        "D": "Phân bón hữu cơ kết hợp phân bón vi sinh"
+      },
+      "answer": "D",
+      "category": "VẬN DỤNG",
+      "explanation": "Phân hữu cơ và phân vi sinh không làm hại đất mà còn cải tạo đất, an toàn cho người và môi trường."
+    }
+  ]
+};
+
 (() => {
   'use strict';
 
@@ -996,14 +1726,19 @@ const NEW_BANK = {
   let currentBankId = BUILT_IN_BANK.id;
 
   function ensureSeedBank() {
-    const seedBank = NEW_BANK;
-    const exists = customBanks.some((bank) => bank.title.toLocaleLowerCase() === seedBank.title.toLocaleLowerCase());
-    if (!exists) {
-      customBanks.push(seedBank);
-      saveCustomBanks();
-    }
-    if (customBanks.some((bank) => bank.id === seedBank.id)) {
-      currentBankId = seedBank.id;
+    const seedBanks = [NEW_BANK, GIA_THE_PHAN_BON_BANK];
+    let added = false;
+    seedBanks.forEach((seedBank) => {
+      const exists = customBanks.some((bank) => bank.title.toLocaleLowerCase() === seedBank.title.toLocaleLowerCase());
+      if (!exists) {
+        customBanks.push(seedBank);
+        added = true;
+      }
+    });
+    if (added) saveCustomBanks();
+    const lastSeed = seedBanks[seedBanks.length - 1];
+    if (customBanks.some((bank) => bank.id === lastSeed.id)) {
+      currentBankId = lastSeed.id;
     }
   }
 

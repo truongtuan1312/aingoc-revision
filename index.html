@@ -5,9 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f5f7f3">
     <title>Ôn tập tế bào nhân thực</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="questions.js" defer></script>
-    <script src="app.js" defer></script>
+    <script>
+      // Mỗi lần mở trang sinh một version mới để browser không dùng bản cũ trong cache.
+      window.ASSET_VERSION = Date.now();
+      (() => {
+        const stylesheet = document.createElement('link');
+        stylesheet.rel = 'stylesheet';
+        stylesheet.href = 'styles.css?v=' + window.ASSET_VERSION;
+        document.head.appendChild(stylesheet);
+      })();
+    </script>
   </head>
   <body>
     <div class="app-shell">
@@ -133,5 +140,15 @@
     </dialog>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script>
+      // async = false giữ thứ tự: app.js cần window.QUIZ_DATA do questions.js đặt.
+      ['questions.js', 'app.js'].forEach((src) => {
+        const script = document.createElement('script');
+        script.src = src + '?v=' + window.ASSET_VERSION;
+        script.async = false;
+        document.body.appendChild(script);
+      });
+    </script>
   </body>
 </html>
