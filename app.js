@@ -1696,6 +1696,1032 @@ const GIA_THE_PHAN_BON_BANK = {
   ]
 };
 
+const DIA_LI_10_HK1_BANK = {
+  "id": "dia-li-10-hk1-trac-nghiem-lam-lai",
+  "title": "Ôn tập Địa lí 10 HK1 - Trắc nghiệm làm lại",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Thời điểm lịch sử Trái Đất bắt đầu cách ngày nay khoảng",
+      "options": {
+        "A": "4,5 tỉ năm.",
+        "B": "3,5 tỉ năm.",
+        "C": "5,5 tỉ năm.",
+        "D": "6,5 tỉ năm."
+      },
+      "answer": "A",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 2,
+      "question": "Quá trình hình thành Trái Đất gắn liền với sự hình thành",
+      "options": {
+        "A": "Ngân Hà.",
+        "B": "Hệ Mặt Trời.",
+        "C": "Mặt Trăng.",
+        "D": "vỏ Trái Đất."
+      },
+      "answer": "B",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 3,
+      "question": "Trong giả thuyết được giới thiệu, khí và bụi chuyển động quanh Mặt Trời dần ngưng tụ tạo thành",
+      "options": {
+        "A": "các ngôi sao.",
+        "B": "các thiên hà.",
+        "C": "các hành tinh.",
+        "D": "các lớp khí quyển."
+      },
+      "answer": "C",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 4,
+      "question": "So với vỏ lục địa thì vỏ đại dương có",
+      "options": {
+        "A": "độ dày lớn hơn, không có tầng granit.",
+        "B": "độ dày nhỏ hơn, có tầng granit.",
+        "C": "độ dày lớn hơn, có tầng granit.",
+        "D": "độ dày nhỏ hơn, không có tầng granit."
+      },
+      "answer": "D",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 5,
+      "question": "Vỏ Trái Đất ở lục địa có độ dày là",
+      "options": {
+        "A": "70 km.",
+        "B": "5 km.",
+        "C": "2900 km.",
+        "D": "3470 km."
+      },
+      "answer": "A",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 6,
+      "question": "Vỏ Trái Đất được chia thành mấy loại?",
+      "options": {
+        "A": "1.",
+        "B": "2.",
+        "C": "3.",
+        "D": "4."
+      },
+      "answer": "B",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN",
+      "explanation": "Hai loại: vỏ lục địa và vỏ đại dương."
+    },
+    {
+      "id": 7,
+      "question": "Vỏ Trái Đất được cấu tạo từ bao nhiêu loại đá?",
+      "options": {
+        "A": "1.",
+        "B": "2.",
+        "C": "3.",
+        "D": "4."
+      },
+      "answer": "C",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN",
+      "explanation": "Ba loại: đá mácma, đá trầm tích, đá biến chất."
+    },
+    {
+      "id": 8,
+      "question": "Cơ chế làm cho các mảng kiến tạo có thể dịch chuyển được trên lớp manti là",
+      "options": {
+        "A": "sự tự quay của Trái Đất theo hướng từ Tây sang Đông.",
+        "B": "sự chuyển động của Trái Đất quanh Mặt Trời theo hướng ngược chiều kim đồng hồ.",
+        "C": "sự tự quay của Trái Đất và sự chuyển động của Trái Đất quanh Mặt Trời.",
+        "D": "sự hoạt động của các dòng đối lưu vật chất nóng chảy trong lòng Trái Đất."
+      },
+      "answer": "D",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 9,
+      "question": "Khi hai mảng tách xa nhau sẽ xảy ra hiện tượng nào dưới đây?",
+      "options": {
+        "A": "Tạo các dãy núi cao, núi lửa, siêu bão.",
+        "B": "Động đất, núi lửa, lũ lụt.",
+        "C": "Bão lũ, mắc ma phun trào.",
+        "D": "Mắc ma trào lên, tạo ra các dãy núi ngầm."
+      },
+      "answer": "D",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 10,
+      "question": "Nếu đi từ phía tây sang phía đông, khi đi qua kinh tuyến 180° người ta phải",
+      "options": {
+        "A": "lùi lại 1 ngày lịch.",
+        "B": "lùi lại 1 giờ.",
+        "C": "tăng thêm 1 ngày lịch.",
+        "D": "tăng thêm 1 giờ."
+      },
+      "answer": "A",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 11,
+      "question": "Trên bề mặt Trái Đất có hiện tượng ngày đêm luân phiên nhau với nhịp điệu 24 giờ là do nguyên nhân nào?",
+      "options": {
+        "A": "Trái Đất tự quay quanh trục.",
+        "B": "Trục Trái Đất nghiêng.",
+        "C": "Trái Đất chuyển động quanh Mặt Trời.",
+        "D": "Trái Đất có dạng hình khối cầu và tự quay quanh trục."
+      },
+      "answer": "D",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 12,
+      "question": "Nơi nào sau đây không có sự chênh lệch giữa ngày và đêm?",
+      "options": {
+        "A": "Chí tuyến.",
+        "B": "Xích đạo.",
+        "C": "Hai cực.",
+        "D": "Vòng cực."
+      },
+      "answer": "B",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 13,
+      "question": "Khu vực có ngày, đêm kéo dài suốt 6 tháng xảy ra tại",
+      "options": {
+        "A": "hai cực.",
+        "B": "vòng cực đến cực.",
+        "C": "xích đạo.",
+        "D": "chí tuyến."
+      },
+      "answer": "A",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN",
+      "explanation": "Chỉ đúng tại hai cực mới có ngày/đêm dài trọn 6 tháng; từ vòng cực đến cực thì độ dài thay đổi từ 1 ngày đến 6 tháng. (Lần trước làm sai câu này — chọn B.)"
+    },
+    {
+      "id": 14,
+      "question": "Thạch quyển bao gồm",
+      "options": {
+        "A": "Bộ phận vỏ lục địa và vỏ đại dương.",
+        "B": "Tầng badan, tầng trầm tích, tầng granit.",
+        "C": "Phần trên của lớp manti và lớp vỏ trái đất.",
+        "D": "Lớp vỏ trái đất."
+      },
+      "answer": "C",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 15,
+      "question": "Phát biểu nào sau đây không đúng về khái niệm thạch quyển?",
+      "options": {
+        "A": "Thạch quyển gồm vỏ Trái Đất và phần cứng mỏng phía trên của manti.",
+        "B": "Thạch quyển có độ dày khoảng 100km, được cấu tạo bằng các loại đá khác nhau.",
+        "C": "Ranh giới bên dưới của thạch quyển tiếp xúc với lớp quánh dẻo của manti.",
+        "D": "Bao quanh Trái Đất và chịu ảnh hưởng của vũ trụ và trước hết là Mặt Trời."
+      },
+      "answer": "D",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN",
+      "explanation": "Ý D là đặc điểm của khí quyển, không phải thạch quyển."
+    },
+    {
+      "id": 16,
+      "question": "Nguồn năng lượng sinh ra nội lực chủ yếu là",
+      "options": {
+        "A": "nguồn năng lượng từ đại dương.",
+        "B": "nguồn năng lượng trong lòng Trái Đất.",
+        "C": "nguồn năng lượng của bức xạ Mặt Trời.",
+        "D": "nguồn năng lượng từ các vụ thử hạt nhân."
+      },
+      "answer": "B",
+      "category": "NỘI LỰC VÀ NGOẠI LỰC"
+    },
+    {
+      "id": 17,
+      "question": "Nội lực là",
+      "options": {
+        "A": "lực phát sinh từ vũ trụ.",
+        "B": "lực phát sinh từ lớp vỏ Trái Đất.",
+        "C": "lực phát sinh từ bên trong Trái Đất.",
+        "D": "lực phát sinh từ bên ngoài trên bề mặt Trái Đất."
+      },
+      "answer": "C",
+      "category": "NỘI LỰC VÀ NGOẠI LỰC"
+    },
+    {
+      "id": 18,
+      "question": "Dãy núi Con Voi ở tả ngạn sông Hồng được hình thành do kết quả của hiện tượng",
+      "options": {
+        "A": "Núi lửa.",
+        "B": "Uốn xếp.",
+        "C": "Động đất, núi lửa.",
+        "D": "Di chuyển của các địa mảng."
+      },
+      "answer": "B",
+      "category": "NỘI LỰC VÀ NGOẠI LỰC",
+      "explanation": "Đề mơ hồ — đáp án phổ biến là B (uốn nếp), nhưng nên hỏi lại giáo viên."
+    },
+    {
+      "id": 19,
+      "question": "Thạch quyển gồm",
+      "options": {
+        "A": "vỏ Trái Đất và phần trên cùng của lớp Man-ti.",
+        "B": "phần trên cùng của lớp Man-ti và đá trầm tích.",
+        "C": "đá badan và phần ở trên cùng của lớp Man-ti.",
+        "D": "phần trên cùng của lớp Man-ti và đá biến chất."
+      },
+      "answer": "A",
+      "category": "TRÁI ĐẤT VÀ THẠCH QUYỂN"
+    },
+    {
+      "id": 20,
+      "question": "Ngoại lực sinh ra do",
+      "options": {
+        "A": "năng lượng của bức xạ Mặt Trời.",
+        "B": "sự vận chuyển của vật chất.",
+        "C": "tác động của gió.",
+        "D": "tác động của nước."
+      },
+      "answer": "A",
+      "category": "NỘI LỰC VÀ NGOẠI LỰC"
+    },
+    {
+      "id": 21,
+      "question": "Ngoại lực là",
+      "options": {
+        "A": "lực phát sinh từ lớp vỏ Trái Đất.",
+        "B": "lực phát sinh từ bên trong Trái Đất.",
+        "C": "lực phát sinh từ các thiên thể trong Hệ Mặt Trời.",
+        "D": "lực phát sinh từ bên ngoài, trên bề mặt Trái Đất."
+      },
+      "answer": "D",
+      "category": "NỘI LỰC VÀ NGOẠI LỰC"
+    },
+    {
+      "id": 22,
+      "question": "Ý nào sau đây không đúng với sự phân bố nhiệt độ không khí theo lục địa và đại dương?",
+      "options": {
+        "A": "Lục địa có nhiệt độ trung bình năm cao nhất.",
+        "B": "Lục địa có nhiệt độ trung bình năm thấp nhất.",
+        "C": "Biên độ nhiệt năm ở lục địa nhỏ.",
+        "D": "Biên độ nhiệt năm ở đại dương nhỏ."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN",
+      "explanation": "Biên độ nhiệt năm ở lục địa lớn, không phải nhỏ."
+    },
+    {
+      "id": 23,
+      "question": "Biên độ nhiệt trong năm theo vĩ độ có đặc điểm",
+      "options": {
+        "A": "tăng dần từ xích đạo về cực.",
+        "B": "giảm dần từ chí tuyến về hai phía.",
+        "C": "giảm dần từ xích đạo về cực.",
+        "D": "không có sự thay đổi nhiều."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 24,
+      "question": "Nhiệt độ trung bình năm theo vĩ độ có đặc điểm",
+      "options": {
+        "A": "tăng dần từ xích đạo về cực.",
+        "B": "giảm dần từ chí tuyến về hai phía.",
+        "C": "giảm dần từ xích đạo về cực.",
+        "D": "không có sự thay đổi nhiều."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 25,
+      "question": "Phát biểu nào sau đây không đúng với sự phân bố nhiệt độ theo vĩ độ địa lí?",
+      "options": {
+        "A": "Nhiệt độ trung bình năm tăng từ xích đạo về cực.",
+        "B": "Nhiệt độ trung bình năm cao nhất là ở chí tuyến.",
+        "C": "Biên độ nhiệt độ năm tăng từ xích đạo về hai cực.",
+        "D": "Biên độ nhiệt độ năm thấp nhất ở khu vực xích đạo."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN",
+      "explanation": "Nhiệt độ trung bình năm giảm từ xích đạo về cực."
+    },
+    {
+      "id": 26,
+      "question": "Càng về vĩ độ cao",
+      "options": {
+        "A": "nhiệt độ trung bình năm càng lớn.",
+        "B": "biên độ nhiệt độ năm càng cao.",
+        "C": "góc chiếu của tia mặt trời càng lớn.",
+        "D": "thời gian có sự chiếu sáng càng dài."
+      },
+      "answer": "B",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 27,
+      "question": "Phát biểu nào sau đây không đúng với sự phân bố nhiệt độ không khí theo địa hình?",
+      "options": {
+        "A": "Càng lên cao, nhiệt độ càng giảm.",
+        "B": "Nhiệt độ thay đổi theo hướng sườn núi.",
+        "C": "Nhiệt độ sườn dốc cao hơn sườn thoải.",
+        "D": "Càng lên cao, biên độ nhiệt độ càng lớn."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN",
+      "explanation": "Đề mơ hồ — đáp án phổ biến là C, nhưng nên hỏi lại giáo viên."
+    },
+    {
+      "id": 28,
+      "question": "Nhân tố nào sau đây không ảnh hưởng đến sự thay đổi của khí áp?",
+      "options": {
+        "A": "Độ cao.",
+        "B": "Nhiệt độ.",
+        "C": "Độ ẩm.",
+        "D": "Hướng gió."
+      },
+      "answer": "D",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 29,
+      "question": "Càng lên cao khí áp càng giảm, nguyên nhân là do khi lên cao",
+      "options": {
+        "A": "lớp không khí càng mỏng nên sức nén giảm khiến khí áp giảm.",
+        "B": "không khí càng khô nên nhẹ hơn khiến khí áp giảm.",
+        "C": "gió thổi càng mạnh đẩy không khí lên khiến khí áp giảm.",
+        "D": "không khí càng loãng sức nén càng nhỏ khiến khí áp giảm."
+      },
+      "answer": "D",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 30,
+      "question": "Các đai áp cao và áp thấp trên Trái Đất phân bố xen kẽ chủ yếu do kết hợp",
+      "options": {
+        "A": "tác động đồng thời của nguyên nhân nhiệt lực và động lực.",
+        "B": "tác động chủ yếu của độ cao và hướng địa hình bề mặt.",
+        "C": "tác động chủ yếu của dòng biển nóng và dòng biển lạnh.",
+        "D": "tác động của sự phân bố dân cư và các hoạt động sản xuất."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 31,
+      "question": "Nơi nào sau đây có mưa ít?",
+      "options": {
+        "A": "Nơi có dòng biển lạnh đi qua.",
+        "B": "Nơi có dòng biển nóng đi qua.",
+        "C": "Nơi có frông hoạt động nhiều.",
+        "D": "Nơi có giải hội tụ nhiệt đới."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 32,
+      "question": "Trên Trái Đất, mưa nhiều nhất ở vùng",
+      "options": {
+        "A": "xích đạo.",
+        "B": "ôn đới.",
+        "C": "chí tuyến.",
+        "D": "cực."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 33,
+      "question": "Trên Trái Đất, mưa ít nhất ở vùng",
+      "options": {
+        "A": "xích đạo.",
+        "B": "ôn đới.",
+        "C": "chí tuyến.",
+        "D": "cực."
+      },
+      "answer": "D",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 34,
+      "question": "Vùng chí tuyến có mưa tương đối ít, chủ yếu là do",
+      "options": {
+        "A": "các khu khí áp cao hoạt động quanh năm.",
+        "B": "các dòng biển lạnh ở cả hai bờ đại dương.",
+        "C": "có gió thường xuyên và gió mùa thổi đến.",
+        "D": "có nhiều khu vực địa hình núi cao đồ sộ."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 35,
+      "question": "Đai áp thấp xích đạo hình thành do",
+      "options": {
+        "A": "không khí bị đốt nóng nở ra.",
+        "B": "tác động của lực Cô-ri-ô-lit nên giáng xuống.",
+        "C": "nhiệt độ xuống thấp, không khí co lại.",
+        "D": "2 dòng không khí gặp nhau thăng lên cao."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 36,
+      "question": "Đai áp cao cực hình thành do",
+      "options": {
+        "A": "không khí bị đốt nóng nở ra.",
+        "B": "tác động của lực Cô-ri-ô-lit nên giáng xuống.",
+        "C": "nhiệt độ xuống thấp, không khí co lại.",
+        "D": "2 dòng không khí gặp nhau thăng lên cao."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 37,
+      "question": "Khu vực xích đạo có lượng mưa",
+      "options": {
+        "A": "ít nhất.",
+        "B": "nhiều nhất.",
+        "C": "trung bình.",
+        "D": "khá nhiều."
+      },
+      "answer": "B",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 38,
+      "question": "Xét về nguồn gốc hình thành thì nguyên nhân hình thành áp cao cực tương tự như nguyên nhân hình thành",
+      "options": {
+        "A": "Áp thấp xích đạo.",
+        "B": "Áp cao cận nhiệt đới.",
+        "C": "Áp thấp ôn đới.",
+        "D": "Áp thấp nhiệt đới."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN",
+      "explanation": "Cả áp cao cực và áp thấp xích đạo đều hình thành do nguyên nhân nhiệt lực; áp cao cận nhiệt đới và áp thấp ôn đới do động lực."
+    },
+    {
+      "id": 39,
+      "question": "Khu vực nào sau đây thường có lượng mưa lớn do ảnh hưởng của khí áp?",
+      "options": {
+        "A": "Các đai khí áp cao cận nhiệt đới.",
+        "B": "Các vùng áp cao lục địa vào mùa đông.",
+        "C": "Các đai khí áp thấp (đặc biệt là áp thấp xích đạo).",
+        "D": "Các khu vực nằm ở trung tâm khối khí lạnh."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 40,
+      "question": "Khu vực nào sau đây thường có mưa nhiều?",
+      "options": {
+        "A": "Nơi dòng biển lạnh đi qua.",
+        "B": "Miền có gió Mậu dịch thổi.",
+        "C": "Nơi ở rất sâu giữa lục địa.",
+        "D": "Miền có gió thổi theo mùa."
+      },
+      "answer": "D",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 41,
+      "question": "Ở Việt Nam có các loại gió nào?",
+      "options": {
+        "A": "Gió Tín phong, gió mùa, gió phơn.",
+        "B": "Gió mùa, gió phơn, gió đất – gió biển, gió núi – gió thung lũng.",
+        "C": "Gió Tín phong, gió mùa và các loại gió địa phương.",
+        "D": "Gió Tín phong, gió phơn, gió đất – gió biển, gió núi – gió thung lũng."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 42,
+      "question": "Vùng cực có lượng mưa thấp nhất do",
+      "options": {
+        "A": "có áp thấp, nhiệt độ cao.",
+        "B": "có áp thấp nhưng nhiệt độ thấp.",
+        "C": "có áp cao, nhiệt độ cao.",
+        "D": "có áp cao, nhiệt độ thấp."
+      },
+      "answer": "D",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 43,
+      "question": "Trên những sườn núi cao đón gió, càng lên cao lượng mưa càng lớn, nhưng đến một độ cao nhất định độ ẩm giảm nên",
+      "options": {
+        "A": "lượng mưa lại giảm.",
+        "B": "lượng mưa tăng mạnh.",
+        "C": "khí áp cao và ít mưa.",
+        "D": "không có hiện tượng mưa nữa."
+      },
+      "answer": "A",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 44,
+      "question": "Gió phơn có đặc điểm",
+      "options": {
+        "A": "tính chất nóng ẩm, mưa lớn.",
+        "B": "tính chất nóng và khô.",
+        "C": "gió thổi liên tục quanh năm.",
+        "D": "loại gió thổi theo mùa."
+      },
+      "answer": "B",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 45,
+      "question": "Nguyên nhân chính khiến khí áp giảm theo độ cao là",
+      "options": {
+        "A": "càng lên cao gió thổi càng mạnh.",
+        "B": "càng lên cao hiện tượng đối lưu càng yếu.",
+        "C": "càng lên cao không khí càng loãng.",
+        "D": "càng lên cao nhiệt độ càng thấp."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 46,
+      "question": "Gió mùa là loại gió thổi theo mùa với đặc tính",
+      "options": {
+        "A": "mùa hạ gió nóng khô, mùa đông gió lạnh ẩm.",
+        "B": "mùa hạ gió nóng ẩm, mùa đông gió lạnh khô.",
+        "C": "mùa hạ gió mát mẻ, mùa đông gió ấm áp.",
+        "D": "mùa hạ gió nóng bức, mùa đông gió lạnh ẩm."
+      },
+      "answer": "B",
+      "category": "KHÍ QUYỂN"
+    },
+    {
+      "id": 47,
+      "question": "Phát biểu nào sau đây không đúng với gió biển, gió đất?",
+      "options": {
+        "A": "Được hình thành ở vùng ven biển.",
+        "B": "Hướng thay đổi theo ngày và đêm.",
+        "C": "Có sự khác nhau rõ rệt về độ ẩm.",
+        "D": "Có sự giống nhau về nguồn gốc."
+      },
+      "answer": "C",
+      "category": "KHÍ QUYỂN",
+      "explanation": "Đề mơ hồ — đáp án phổ biến là C, nhưng nên hỏi lại giáo viên."
+    },
+    {
+      "id": 48,
+      "question": "Thủy quyển bao gồm nước",
+      "options": {
+        "A": "trong các biển, đại dương, trên các lục địa và trong khí quyển.",
+        "B": "trong các biển, đại dương, trong các hồ trên lục địa và trong khí quyển.",
+        "C": "trong các biển, trong các hồ trên lục địa và trong khí quyển.",
+        "D": "trong các đại dương, trong các hồ trên lục địa và trong khí quyển."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 49,
+      "question": "Đối với chế độ nước sông, hồ – đầm có vai trò",
+      "options": {
+        "A": "điều tiết chế độ dòng chảy của sông.",
+        "B": "tăng thời gian thoát nước trên sông.",
+        "C": "quy định mùa cạn – mùa lũ của sông.",
+        "D": "tăng thời gian tập trung nước trên sông."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 50,
+      "question": "Ở miền khí hậu nóng, ẩm nhân tố chủ yếu tác động đến chế độ nước sông là",
+      "options": {
+        "A": "chế độ mưa.",
+        "B": "nước ngầm.",
+        "C": "thực vật.",
+        "D": "địa hình."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 51,
+      "question": "Ở miền núi nước sông chảy nhanh hơn ở đồng bằng là do có",
+      "options": {
+        "A": "độ dốc địa hình.",
+        "B": "nhiều thung lũng.",
+        "C": "địa hình phức tạp.",
+        "D": "nhiều đỉnh núi cao."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 52,
+      "question": "Ở những vùng đất, đá thấm nước nhiều, nhân tố nào sau đây có vai trò đáng kể trong việc điều hoà chế độ nước của sông?",
+      "options": {
+        "A": "Nước ngầm.",
+        "B": "Thực vật.",
+        "C": "Băng tuyết.",
+        "D": "Địa hình."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 53,
+      "question": "Ở miền ôn đới lạnh, nhân tố chủ yếu tác động đến chế độ nước sông là",
+      "options": {
+        "A": "thực vật.",
+        "B": "chế độ mưa.",
+        "C": "băng tuyết.",
+        "D": "địa hình."
+      },
+      "answer": "C",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 54,
+      "question": "Ở miền ôn đới lạnh, sông thường lũ lụt vào mùa nào trong năm?",
+      "options": {
+        "A": "Mùa hạ.",
+        "B": "Mùa đông.",
+        "C": "Mùa xuân.",
+        "D": "Mùa thu."
+      },
+      "answer": "C",
+      "category": "THỦY QUYỂN",
+      "explanation": "Mùa xuân băng tuyết tan nên sông có lũ."
+    },
+    {
+      "id": 55,
+      "question": "Phân loại hồ theo nguồn gốc hình thành, có các loại",
+      "options": {
+        "A": "hồ băng hà và hồ nhân tạo.",
+        "B": "hồ tự nhiên và hồ nhân tạo.",
+        "C": "hồ tự nhiên và hồ móng ngựa.",
+        "D": "hồ băng hà và hồ miệng núi lửa."
+      },
+      "answer": "B",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 56,
+      "question": "Băng hà có tác dụng chính trong việc",
+      "options": {
+        "A": "dự trữ nguồn nước ngọt.",
+        "B": "điều hoà khí hậu.",
+        "C": "hạ thấp mực nước biển.",
+        "D": "nâng độ cao địa hình."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 57,
+      "question": "Sông nằm trong khu vực xích đạo thường có nhiều nước",
+      "options": {
+        "A": "vào mùa hạ.",
+        "B": "vào mùa xuân.",
+        "C": "quanh năm.",
+        "D": "theo mùa."
+      },
+      "answer": "C",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 58,
+      "question": "Ý nghĩa của hồ đầm nối với sông là",
+      "options": {
+        "A": "điều hòa chế độ nước sông.",
+        "B": "làm tăng tốc độ dòng chảy.",
+        "C": "tạo ra nhiều thung lũng.",
+        "D": "giảm số phụ lưu sông."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 59,
+      "question": "Nguyên nhân gây ra thuỷ triều là do",
+      "options": {
+        "A": "sức hút của hành tinh ở thiên hà.",
+        "B": "hoạt động của các dòng biển lớn.",
+        "C": "sức hút của Mặt Trăng, Mặt Trời.",
+        "D": "hoạt động của núi lửa, động đất."
+      },
+      "answer": "C",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 60,
+      "question": "Sóng biển là",
+      "options": {
+        "A": "sự dao động của mực nước biển, đại dương trong một ngày.",
+        "B": "sự dao động tại chỗ của nước biển theo chiều thẳng đứng.",
+        "C": "sự dao động tại chỗ của nước biển theo chiều ngang.",
+        "D": "sự dao động của mực nước biển, đại dương theo mùa."
+      },
+      "answer": "B",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 61,
+      "question": "Độ muối nước biển thấp nhất ở vùng",
+      "options": {
+        "A": "xích đạo.",
+        "B": "chí tuyến.",
+        "C": "cực.",
+        "D": "ôn đới."
+      },
+      "answer": "C",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 62,
+      "question": "Độ muối nước biển lớn nhất ở vùng",
+      "options": {
+        "A": "xích đạo.",
+        "B": "chí tuyến.",
+        "C": "cực.",
+        "D": "ôn đới."
+      },
+      "answer": "B",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 63,
+      "question": "Độ muối trung bình của nước biển là",
+      "options": {
+        "A": "33‰.",
+        "B": "34‰.",
+        "C": "35‰.",
+        "D": "36‰."
+      },
+      "answer": "C",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 64,
+      "question": "Nhiệt độ trung bình bề mặt toàn bộ đại dương nhìn chung",
+      "options": {
+        "A": "khoảng 17°C.",
+        "B": "khoảng 27°C.",
+        "C": "khoảng 10°C.",
+        "D": "không thay đổi theo mùa trong năm."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 65,
+      "question": "Thủy triều là",
+      "options": {
+        "A": "sự dao động của mực nước biển, đại dương trong một ngày.",
+        "B": "sự dao động tại chỗ của nước biển theo chiều thẳng đứng.",
+        "C": "sự dao động tại chỗ của nước biển theo chiều ngang.",
+        "D": "sự dao động của mực nước biển, đại dương theo mùa."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 66,
+      "question": "Các dòng biển nóng thường hình thành ở khu vực nào của Trái Đất?",
+      "options": {
+        "A": "Xích đạo.",
+        "B": "Chí tuyến.",
+        "C": "Ôn đới.",
+        "D": "Vùng cực."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 67,
+      "question": "Các dòng biển nóng thường xuất phát từ",
+      "options": {
+        "A": "vĩ độ thấp chảy về vĩ độ cao.",
+        "B": "vĩ độ cao chảy về vĩ độ thấp.",
+        "C": "vĩ độ trung bình chảy về vĩ độ cao.",
+        "D": "vĩ độ trung bình chảy về vĩ độ thấp."
+      },
+      "answer": "A",
+      "category": "THỦY QUYỂN"
+    },
+    {
+      "id": 68,
+      "question": "Đất là lớp vật chất mỏng",
+      "options": {
+        "A": "trên bề mặt lục địa và đảo.",
+        "B": "nằm dưới tầng đá gốc.",
+        "C": "nằm dưới tầng đá mẹ.",
+        "D": "trên bề mặt băng tuyết."
+      },
+      "answer": "A",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 69,
+      "question": "Đặc trưng quan trọng của đất là",
+      "options": {
+        "A": "độ dày.",
+        "B": "màu sắc.",
+        "C": "tuổi đất.",
+        "D": "độ phì."
+      },
+      "answer": "D",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 70,
+      "question": "Độ phì là",
+      "options": {
+        "A": "lớp vật chất tơi xốp nằm trên cùng của bề mặt lục địa.",
+        "B": "lớp phủ bên ngoài Trái Đất bao gồm các thành phần vô cơ, hữu cơ, nước, không khí.",
+        "C": "khả năng cung cấp các yếu tố cần thiết cho thực vật sinh trưởng và phát triển.",
+        "D": "lớp nằm phía dưới lớp đất và phía trên cùng của tầng đá gốc."
+      },
+      "answer": "C",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 71,
+      "question": "Nhân tố nào đóng vai trò quyết định đến thành phần khoáng vật, thành phần cơ giới của đất?",
+      "options": {
+        "A": "Địa hình.",
+        "B": "Khí hậu.",
+        "C": "Đá mẹ.",
+        "D": "Sinh vật."
+      },
+      "answer": "C",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 72,
+      "question": "Nhân tố nào đóng vai trò cung cấp chất dinh dưỡng cho đất?",
+      "options": {
+        "A": "Địa hình.",
+        "B": "Khí hậu.",
+        "C": "Đá mẹ.",
+        "D": "Sinh vật."
+      },
+      "answer": "D",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 73,
+      "question": "Nhân tố nào sau đây có tác động đến việc tạo nên thành phần hữu cơ cho đất?",
+      "options": {
+        "A": "Khí hậu.",
+        "B": "Sinh vật.",
+        "C": "Địa hình.",
+        "D": "Đá mẹ."
+      },
+      "answer": "B",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 74,
+      "question": "Ở vùng núi cao, nhiệt độ thấp nên đất có đặc điểm gì?",
+      "options": {
+        "A": "quá trình phá hủy đá xảy ra chậm, làm cho quá trình hình thành đất yếu.",
+        "B": "quá trình phá hủy đá xảy ra nhanh, lớp đất phủ dày.",
+        "C": "quá trình phá hủy đá không diễn ra được, không có lớp đất phủ lên bề mặt.",
+        "D": "đá bị phá hủy rất nhanh, lớp đất phủ trên bề mặt rất dày."
+      },
+      "answer": "A",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 75,
+      "question": "Tác động nào sau đây không phải là tác động tích cực của con người đến sự hình thành đất?",
+      "options": {
+        "A": "Thau chua, rửa mặn.",
+        "B": "Bón phân, cải tạo đất.",
+        "C": "Đốt rừng làm rẫy.",
+        "D": "Trồng rừng."
+      },
+      "answer": "C",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 76,
+      "question": "Đặc trưng cơ bản của đất là",
+      "options": {
+        "A": "tơi xốp.",
+        "B": "độ phì.",
+        "C": "độ ẩm.",
+        "D": "vụn bở."
+      },
+      "answer": "B",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 77,
+      "question": "Đất là lớp vật chất",
+      "options": {
+        "A": "tơi xốp ở bề mặt lục địa.",
+        "B": "rắn ở bề mặt vỏ trái đất.",
+        "C": "rắn ở bề mặt lục địa.",
+        "D": "vụn ở bề mặt vỏ trái đất."
+      },
+      "answer": "A",
+      "category": "ĐẤT (THỔ NHƯỠNG)"
+    },
+    {
+      "id": 78,
+      "question": "Sinh quyển là",
+      "options": {
+        "A": "Lớp vật chất rắn bao bọc phía ngoài của Trái Đất.",
+        "B": "Bộ phận của lớp vỏ Trái Đất, nơi có sự sống tồn tại.",
+        "C": "Toàn bộ lớp không khí bao quanh bề mặt của Trái Đất.",
+        "D": "Tập hợp toàn bộ nguồn nước tồn tại trên bề mặt Trái Đất."
+      },
+      "answer": "B",
+      "category": "SINH QUYỂN"
+    },
+    {
+      "id": 79,
+      "question": "Phạm vi của sinh quyển bao gồm",
+      "options": {
+        "A": "Toàn bộ khí quyển, toàn bộ thủy quyển và toàn bộ thạch quyển.",
+        "B": "Tầng bình lưu, phần nước mặt và toàn bộ lớp vỏ lục địa.",
+        "C": "Phần cao khí quyển, đáy đại dương và lớp manti phía trên.",
+        "D": "Phần thấp khí quyển, toàn bộ thủy quyển và phần trên thạch quyển."
+      },
+      "answer": "D",
+      "category": "SINH QUYỂN"
+    },
+    {
+      "id": 80,
+      "question": "Ranh giới trên của sinh quyển tiếp xúc với",
+      "options": {
+        "A": "Lớp ô-dôn của khí quyển.",
+        "B": "Đỉnh tầng đối lưu của khí quyển.",
+        "C": "Ranh giới ngoài của tầng điện li.",
+        "D": "Bề mặt trên của tầng trung lưu."
+      },
+      "answer": "A",
+      "category": "SINH QUYỂN"
+    },
+    {
+      "id": 81,
+      "question": "Ranh giới dưới của sinh quyển trên đất liền dừng lại ở",
+      "options": {
+        "A": "Mặt trên của lớp phủ thực vật.",
+        "B": "Ranh giới dưới của lớp đất canh tác.",
+        "C": "Đáy của lớp vỏ phong hóa.",
+        "D": "Mặt trên của lớp manti Trái Đất."
+      },
+      "answer": "C",
+      "category": "SINH QUYỂN"
+    },
+    {
+      "id": 82,
+      "question": "Nhóm yếu tố khí hậu tác động trực tiếp đến sinh vật",
+      "options": {
+        "A": "Độ cao và hướng sườn.",
+        "B": "Độ pH và độ phì đất.",
+        "C": "Nguồn thức ăn và nơi ở.",
+        "D": "Nhiệt độ và ánh sáng."
+      },
+      "answer": "D",
+      "category": "SINH QUYỂN"
+    },
+    {
+      "id": 83,
+      "question": "Nhóm yếu tố địa hình tác động đến sự phân bố thực vật",
+      "options": {
+        "A": "Độ muối, nhiệt độ và dòng biển.",
+        "B": "Độ cao, độ dốc và hướng sườn.",
+        "C": "Độ pH, cấu trúc và độ phì đất.",
+        "D": "Ánh sáng, thức ăn và hoạt động người."
+      },
+      "answer": "B",
+      "category": "SINH QUYỂN"
+    },
+    {
+      "id": 84,
+      "question": "Tác động của con người đến sinh vật được thể hiện qua",
+      "options": {
+        "A": "Mở rộng cây trồng, vật nuôi, phá rừng và tạo nhiều giống mới.",
+        "B": "Chỉ làm thu hẹp phạm vi sinh sống của mọi loài trong tự nhiên.",
+        "C": "Chỉ làm tăng số lượng các loài hoang dã trong mọi hệ sinh thái.",
+        "D": "Không làm thay đổi phạm vi phân bố của các loài cây trồng, vật nuôi."
+      },
+      "answer": "A",
+      "category": "SINH QUYỂN"
+    }
+  ]
+};
+
 (() => {
   'use strict';
 
@@ -1726,7 +2752,7 @@ const GIA_THE_PHAN_BON_BANK = {
   let currentBankId = BUILT_IN_BANK.id;
 
   function ensureSeedBank() {
-    const seedBanks = [NEW_BANK, GIA_THE_PHAN_BON_BANK];
+    const seedBanks = [NEW_BANK, GIA_THE_PHAN_BON_BANK, DIA_LI_10_HK1_BANK];
     let added = false;
     seedBanks.forEach((seedBank) => {
       const exists = customBanks.some((bank) => bank.title.toLocaleLowerCase() === seedBank.title.toLocaleLowerCase());
