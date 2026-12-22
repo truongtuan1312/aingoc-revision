@@ -1,0 +1,1644 @@
+{
+  "id": "sinh-10-te-bao-on-tap",
+  "title": "Sinh 10: Tế bào (nhân sơ, nhân thực, vận chuyển, truyền tin, enzyme)",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Cấu trúc nào sau đây thuộc loại tế bào nhân sơ?",
+      "options": { "A": "Virus.", "B": "Tế bào thực vật.", "C": "Tế bào động vật.", "D": "Vi khuẩn." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 2,
+      "question": "Tế bào nhân sơ được cấu tạo bởi 3 thành phần chính là",
+      "options": {
+        "A": "màng sinh chất, tế bào chất, vùng nhân.",
+        "B": "tế bào chất, vùng nhân, các bào quan.",
+        "C": "màng sinh chất, các bào quan, vùng nhân.",
+        "D": "nhân, các bào quan, màng sinh chất."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 3,
+      "question": "Tế bào vi khuẩn không có thành phần nào sau đây?",
+      "options": { "A": "Màng ngoài.", "B": "Thành tế bào.", "C": "Hệ thống nội màng.", "D": "Lông." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 4,
+      "question": "Cho các đặc điểm sau:\n(1) Không có màng nhân.\n(2) Không có nhiều loại bào quan.\n(3) Không có hệ thống nội màng.\n(4) Thành tế bào luôn được cấu tạo từ peptidoglycan.\nCó mấy đặc điểm là chung cho tất cả các tế bào nhân sơ?",
+      "options": { "A": "1.", "B": "3.", "C": "2.", "D": "4." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN SƠ",
+      "explanation": "(1), (2), (3) đúng. (4) sai vì vi khuẩn cổ không có thành peptidoglycan."
+    },
+    {
+      "id": 5,
+      "question": "Thành tế bào vi khuẩn cấu tạo từ",
+      "options": { "A": "peptidoglycan.", "B": "cellulose.", "C": "chitin.", "D": "polysaccharide." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 6,
+      "question": "Vùng nhân của tế bào vi khuẩn có đặc điểm",
+      "options": {
+        "A": "chứa một phân tử DNA dạng vòng, mạch kép.",
+        "B": "chứa một phân tử DNA dạng thẳng, xoắn kép.",
+        "C": "chứa một phân tử DNA dạng vòng, mạch đơn.",
+        "D": "chứa một phân tử DNA được bao bọc bởi 1 lớp màng."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 7,
+      "question": "Tế bào vi khuẩn có chứa bào quan",
+      "options": { "A": "lisosome.", "B": "ribosome.", "C": "trung thể.", "D": "lưới nội chất." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 8,
+      "question": "Tế bào vi khuẩn được gọi là tế bào nhân sơ vì",
+      "options": {
+        "A": "vi khuẩn xuất hiện rất sớm.",
+        "B": "vi khuẩn chứa trong nhân một phân tử DNA dạng vòng.",
+        "C": "vi khuẩn có cấu trúc đơn bào.",
+        "D": "vi khuẩn chưa có màng nhân."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN SƠ",
+      "explanation": "Trong sách câu này khoanh cả B và D — đáp án đúng là D: chưa có màng nhân mới là lí do gọi là nhân sơ."
+    },
+    {
+      "id": 9,
+      "question": "Người ta chia vi khuẩn ra hai loại là vi khuẩn Gram dương và vi khuẩn Gram âm dựa vào",
+      "options": {
+        "A": "cấu trúc và thành phần hóa học của thành tế bào.",
+        "B": "cấu trúc của nhân tế bào.",
+        "C": "số lượng plasmid trong tế bào chất của vi khuẩn.",
+        "D": "khả năng chịu nhiệt của vi khuẩn."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 10,
+      "question": "Cho các đặc điểm sau:\n(1) có hệ thống nội màng.\n(2) có khung xương tế bào.\n(3) các bào quan có màng bao bọc.\n(4) có ribosome và các hạt dự trữ.\nCó mấy đặc điểm thuộc về tế bào nhân sơ?",
+      "options": { "A": "1.", "B": "2.", "C": "3.", "D": "4." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ",
+      "explanation": "Chỉ (4) đúng với tế bào nhân sơ."
+    },
+    {
+      "id": 11,
+      "question": "Chức năng của thành tế bào vi khuẩn là",
+      "options": {
+        "A": "giúp vi khuẩn di chuyển.",
+        "B": "tham gia vào quá trình nhân bào.",
+        "C": "duy trì hình dạng của tế bào.",
+        "D": "trao đổi chất với môi trường."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 12,
+      "question": "Tế bào vi khuẩn có các hạt ribosome làm nhiệm vụ",
+      "options": {
+        "A": "bảo vệ cho tế bào.",
+        "B": "chứa chất dự trữ cho tế bào.",
+        "C": "tham gia vào quá trình phân bào.",
+        "D": "tổng hợp protein cho tế bào."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 13,
+      "question": "Cho các ý sau:\n(1) Kích thước nhỏ\n(2) Chỉ có ribosome\n(3) Bào quan không có màng bọc\n(4) Thành tế bào bằng peptidoglycan\n(5) Nhân chứa phân tử DNA dạng vòng\n(6) Tế bào chất có chứa plasmid\nTrong các ý trên có những ý nào là đặc điểm của các tế bào vi khuẩn?",
+      "options": {
+        "A": "(1), (2), (3), (4), (5)",
+        "B": "(1), (2), (3), (4), (6)",
+        "C": "(1), (3), (4), (5), (6)",
+        "D": "(2), (3), (4), (5), (6)"
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN SƠ",
+      "explanation": "(5) sai vì vi khuẩn chưa có nhân, chỉ có vùng nhân."
+    },
+    {
+      "id": 14,
+      "question": "Biết S là diện tích bao quanh tế bào, V là thể tích tế bào. Vi khuẩn có kích thước nhỏ nên tỉ lệ S/V lớn. Đặc điểm này giúp cho vi khuẩn",
+      "options": {
+        "A": "dễ dàng trao đổi chất với môi trường.",
+        "B": "dễ dàng gây bệnh cho loài vật chủ.",
+        "C": "dễ dàng tránh được kẻ thù, hóa chất độc.",
+        "D": "dễ dàng biến đổi trước môi trường sống."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 15,
+      "question": "Màng sinh chất của tế bào vi khuẩn không có",
+      "options": { "A": "phospholipid.", "B": "lipit.", "C": "protein.", "D": "cholesterol." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 16,
+      "question": "Plasmid không phải là vật chất di truyền tối cần thiết đối với tế bào nhân sơ vì",
+      "options": {
+        "A": "chiếm tỷ lệ rất ít.",
+        "B": "thiếu nó tế bào vẫn phát triển bình thường.",
+        "C": "số lượng nucleotide rất ít.",
+        "D": "nó có dạng kép vòng."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 17,
+      "question": "Một số loại vi khuẩn gây bệnh ở người, bên ngoài thành tế bào còn có lớp màng ngoài giúp nó",
+      "options": {
+        "A": "dễ di chuyển.",
+        "B": "dễ thực hiện trao đổi chất.",
+        "C": "ít bị các tế bào bạch cầu tiêu diệt.",
+        "D": "không bị tiêu diệt bởi thuốc kháng sinh."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 18,
+      "question": "Tế bào nhân sơ có kích thước khoảng",
+      "options": { "A": "1-5 mm.", "B": "3-5 µm.", "C": "1-5 µm.", "D": "3-5 cm." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 19,
+      "question": "Loài nào sau đây là sinh vật nhân sơ?",
+      "options": { "A": "HIV.", "B": "Ruồi giấm.", "C": "Trực khuẩn lao.", "D": "Nấm men." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 20,
+      "question": "Tế bào vi khuẩn không có thành phần nào sau đây?",
+      "options": { "A": "Vùng nhân.", "B": "Thành tế bào.", "C": "Màng sinh chất.", "D": "Ti thể." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 21,
+      "question": "Tuỳ theo cấu trúc và thành phần hoá học của lớp peptidoglycan, vi khuẩn được chia thành",
+      "options": {
+        "A": "vi khuẩn sống kí sinh và vi khuẩn sống tự do.",
+        "B": "vi khuẩn Gram dương và vi khuẩn Gram âm.",
+        "C": "vi khuẩn dị dưỡng và vi khuẩn tự dưỡng.",
+        "D": "vi khuẩn gây bệnh và vi khuẩn không gây bệnh."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN SƠ"
+    },
+    {
+      "id": 22,
+      "question": "Có bao nhiêu phát biểu sau đây là đúng khi nói về tế bào nhân sơ?\n(1) Có tỉ lệ S/V nhỏ nên quá trình trao đổi chất với môi trường diễn ra nhanh chóng.\n(2) Bên trong màng sinh chất là thành tế bào được cấu tạo từ peptidoglycan.\n(3) Ribosome là bào quan duy nhất ở tế bào vi khuẩn.\n(4) Vật chất di truyền của tế bào nhân sơ là phân tử DNA mạch kép, dạng vòng.\n(5) Sinh vật nhân sơ gồm vi khuẩn, vi khuẩn cổ.",
+      "options": { "A": "3.", "B": "2.", "C": "1.", "D": "4." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN SƠ",
+      "explanation": "Đúng: (3), (4), (5). (1) sai vì S/V lớn. (2) sai vì thành tế bào nằm bên ngoài màng sinh chất."
+    },
+    {
+      "id": 23,
+      "type": "truefalse",
+      "question": "Khi nói về tế bào nhân sơ",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN SƠ",
+      "statements": [
+        { "key": "a", "text": "Tế bào nhân sơ chưa có nhân hoàn chỉnh và đã xuất hiện một số bào quan có màng bao bọc.", "answer": false, "explanation": "Bào quan của tế bào nhân sơ chưa có màng bao bọc." },
+        { "key": "b", "text": "Vùng nhân của tế bào nhân sơ chỉ chứa 1 phân tử DNA dạng vòng duy nhất.", "answer": true },
+        { "key": "c", "text": "Tỉ lệ diện tích bề mặt trên thể tích càng lớn, quá trình trao đổi chất giữa tế bào và môi trường càng chậm.", "answer": false, "explanation": "S/V càng lớn thì trao đổi chất càng nhanh." },
+        { "key": "d", "text": "Thiếu plasmid, tế bào nhân sơ vẫn không thể sinh trưởng bình thường.", "answer": false, "explanation": "Thiếu plasmid tế bào vẫn sinh trưởng bình thường." }
+      ]
+    },
+    {
+      "id": 24,
+      "type": "truefalse",
+      "question": "Khi nói về cấu tạo tế bào vi khuẩn",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN SƠ",
+      "statements": [
+        { "key": "a", "text": "Vi khuẩn Gram âm khi nhuộm Gram có màu đỏ.", "answer": true },
+        { "key": "b", "text": "Vật chất di truyền của vi khuẩn là phân tử DNA mạch đơn, dạng vòng, trần.", "answer": false, "explanation": "DNA của vi khuẩn là mạch kép, không phải mạch đơn." },
+        { "key": "c", "text": "Tế bào vi khuẩn chỉ có 1 loại bào quan là ribosome.", "answer": true },
+        { "key": "d", "text": "Mọi vi khuẩn đều có 3 thành phần chính là màng ngoài, tế bào chất và vùng nhân.", "answer": false, "explanation": "Ba thành phần chính là màng sinh chất, tế bào chất và vùng nhân; màng ngoài chỉ có ở vi khuẩn Gram âm." }
+      ]
+    },
+    {
+      "id": 25,
+      "type": "truefalse",
+      "question": "Khi nói về chức năng của màng tế bào (màng sinh chất) của vi khuẩn",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN SƠ",
+      "statements": [
+        { "key": "a", "text": "Mang thông tin di truyền quy định đặc điểm tế bào.", "answer": false, "explanation": "Đây là chức năng của vùng nhân (DNA)." },
+        { "key": "b", "text": "Thực hiện một số quá trình chuyển hóa vật chất và năng lượng.", "answer": true },
+        { "key": "c", "text": "Kiểm soát quá trình trao đổi chất có chọn lọc của tế bào.", "answer": true },
+        { "key": "d", "text": "Quy định hình dạng và bảo vệ tế bào.", "answer": false, "explanation": "Đây là chức năng của thành tế bào." }
+      ]
+    },
+    {
+      "id": 26,
+      "type": "truefalse",
+      "question": "Khi nói về tế bào nhân sơ (tiếp)",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN SƠ",
+      "statements": [
+        { "key": "a", "text": "Các tế bào nhân sơ có kích thước nhỏ nên sinh trưởng, sinh sản nhanh.", "answer": true },
+        { "key": "b", "text": "Thành tế bào cấu tạo chủ yếu là chitin.", "answer": false, "explanation": "Thành tế bào vi khuẩn cấu tạo từ peptidoglycan." },
+        { "key": "c", "text": "Bào quan của tế bào nhân sơ có màng bao bọc.", "answer": false, "explanation": "Bào quan của tế bào nhân sơ chưa có màng bao bọc." },
+        { "key": "d", "text": "Tế bào nhân sơ chưa có hệ thống nội màng, chưa có màng nhân.", "answer": true }
+      ]
+    },
+    {
+      "id": 27,
+      "question": "Cho các ý sau:\n(1) Có thành tế bào bao bọc bên ngoài\n(2) Có màng nhân bao bọc vật chất di truyền\n(3) Trong tế bào chất có hệ thống các bào quan\n(4) Có hệ thống nội màng chia tế bào chất thành các xoang nhỏ\n(5) Nhân chứa các nhiễm sắc thể (NST), NST lại gồm DNA và protein\nTrong các ý trên, có mấy ý là đặc điểm chung của tế bào nhân thực?",
+      "options": { "A": "2", "B": "4", "C": "3", "D": "5" },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "(1) sai vì tế bào động vật không có thành tế bào."
+    },
+    {
+      "id": 28,
+      "question": "Đặc điểm không có ở tế bào nhân thực là",
+      "options": {
+        "A": "có màng nhân, có hệ thống các bào quan.",
+        "B": "tế bào chất được chia thành nhiều xoang riêng biệt.",
+        "C": "có thành tế bào bằng peptidoglycan.",
+        "D": "các bào quan có màng bao bọc."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 29,
+      "question": "Cấu trúc nào sau đây có ở tất cả các tế bào động vật?",
+      "options": { "A": "Không bào", "B": "Thành cellulose", "C": "Lục lạp", "D": "Ti thể" },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Trong sách câu này khoanh cả A và D — đáp án đúng là D, vì không bào không có ở mọi tế bào động vật."
+    },
+    {
+      "id": 30,
+      "question": "Nhân của tế bào nhân thực không có đặc điểm nào sau đây?",
+      "options": {
+        "A": "Nhân được bao bọc bởi lớp màng kép.",
+        "B": "Nhân chứa chất nhiễm sắc gồm DNA liên kết với protein.",
+        "C": "Màng nhân có nhiều lỗ nhỏ để trao đổi chất với ngoài nhân.",
+        "D": "Nhân chứa nhiều phân tử DNA dạng vòng."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "DNA trong nhân tế bào nhân thực ở dạng mạch thẳng."
+    },
+    {
+      "id": 31,
+      "question": "Trong thành phần của nhân tế bào có",
+      "options": { "A": "nitric acid.", "B": "phosphoric acid.", "C": "clohidric acid.", "D": "sunfuric acid." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Thành phần cấu tạo DNA, RNA có nucleotide chứa gốc phosphate."
+    },
+    {
+      "id": 32,
+      "question": "Lưới nội chất hạt trong tế bào nhân thực có chức năng nào sau đây?",
+      "options": {
+        "A": "Bao gói các sản phẩm được tổng hợp trong tế bào.",
+        "B": "Tổng hợp protein tiết ra ngoài và protein cấu tạo nên màng tế bào.",
+        "C": "Sản xuất enzyme tham gia vào quá trình tổng hợp lipid.",
+        "D": "Chuyển hóa đường và phân hủy chất độc hại đối với cơ thể."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 33,
+      "question": "Mạng lưới nội chất trơn không có chức năng nào sau đây?",
+      "options": {
+        "A": "Sản xuất enzyme tham gia vào quá trình tổng hợp lipid.",
+        "B": "Chuyển hóa đường trong tế bào.",
+        "C": "Phân hủy các chất độc hại trong tế bào.",
+        "D": "Sinh tổng hợp protein."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 34,
+      "question": "Bào quan ribosome không có đặc điểm",
+      "options": {
+        "A": "làm nhiệm vụ tổng hợp protein.",
+        "B": "được cấu tạo bởi hai thành phần chính là rRNA và protein.",
+        "C": "có cấu tạo gồm một tiểu phần lớn và một tiểu phần bé.",
+        "D": "được bao bọc bởi màng kép phospholipid."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 35,
+      "question": "Những bộ phận nào của tế bào tham gia việc vận chuyển một protein ra khỏi tế bào?",
+      "options": {
+        "A": "Lưới nội chất hạt, bộ máy Golgi, túi tiết, màng tế bào.",
+        "B": "Lưới nội chất trơn, bộ máy Golgi, túi tiết, màng tế bào.",
+        "C": "Bộ máy Golgi, túi tiết, màng tế bào.",
+        "D": "Ribosome, bộ máy Golgi, túi tiết, màng tế bào."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 36,
+      "question": "Tế bào nào sau đây có lưới nội chất trơn phát triển?",
+      "options": { "A": "Tế bào biểu bì.", "B": "Tế bào gan.", "C": "Tế bào hồng cầu.", "D": "Tế bào cơ." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 37,
+      "question": "Cấu trúc nằm bên trong tế bào gồm một hệ thống túi dẹp xếp song song nhau được gọi là",
+      "options": { "A": "lưới nội chất.", "B": "bộ máy Golgi.", "C": "ribosome.", "D": "màng sinh chất." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 38,
+      "question": "Cho các ý sau đây:\n(1) Có cấu tạo tương tự như cấu tạo của màng tế bào.\n(2) Là một hệ thống ống và xoang phân nhánh thông với nhau.\n(3) Phân chia tế bào chất thành các xoang nhỏ (tạo ra sự xoang hóa).\n(4) Có chứa hệ enzyme làm nhiệm vụ tổng hợp lipid.\n(5) Có chứa hệ enzyme làm nhiệm vụ tổng hợp protein.\nTrong các ý trên có mấy ý là đặc điểm chung của lưới nội chất trơn và lưới nội chất hạt?",
+      "options": { "A": "2", "B": "3", "C": "4", "D": "5" },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Chung: (1), (2), (3). (4) riêng của lưới nội chất trơn, (5) riêng của lưới nội chất hạt."
+    },
+    {
+      "id": 39,
+      "question": "Hemoglobin có nhiệm vụ vận chuyển oxi trong máu gồm 2 chuỗi polypeptide α và 2 chuỗi polypeptide β. Bào quan làm nhiệm vụ tổng hợp protein cung cấp cho quá trình tổng hợp hemoglobin là",
+      "options": { "A": "ti thể.", "B": "bộ máy Golgi.", "C": "lưới nội chất hạt.", "D": "lưới nội chất trơn." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 40,
+      "question": "Lưới nội chất trơn không có chức năng nào?",
+      "options": {
+        "A": "Tổng hợp bào quan peroxysome.",
+        "B": "Tổng hợp lipid, phân giải chất độc.",
+        "C": "Tổng hợp protein.",
+        "D": "Vận chuyển nội bào."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Tổng hợp protein là chức năng của lưới nội chất hạt."
+    },
+    {
+      "id": 41,
+      "question": "Các ribosome được quan sát thấy trong các tế bào chuyên hoá trong việc tổng hợp",
+      "options": { "A": "lipid.", "B": "polysaccharide.", "C": "protein.", "D": "glucose." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 42,
+      "question": "Ở cơ thể người, loại tế bào nào sau đây không có nhân?",
+      "options": { "A": "Hồng cầu.", "B": "Bạch cầu.", "C": "Tế bào cơ vân.", "D": "Tế bào biểu bì." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 43,
+      "question": "Ở cơ thể người, loại tế bào nào sau đây có nhiều nhân?",
+      "options": { "A": "Hồng cầu.", "B": "Bạch cầu.", "C": "Tế bào cơ vân.", "D": "Tế bào biểu bì." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 44,
+      "question": "Loại bào quan giữ chức năng cung cấp nguồn năng lượng chủ yếu của tế bào là",
+      "options": { "A": "ribosome.", "B": "bộ máy Golgi.", "C": "lưới nội chất.", "D": "ti thể." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 45,
+      "question": "Bào quan chỉ có ở tế bào động vật không có ở tế bào thực vật là",
+      "options": { "A": "ti thể.", "B": "lưới nội chất.", "C": "bộ máy Golgi.", "D": "trung thể." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 46,
+      "question": "Loại bào quan chỉ có ở tế bào thực vật không có ở tế bào động vật là",
+      "options": { "A": "ti thể.", "B": "trung thể.", "C": "lục lạp.", "D": "lưới nội chất hạt." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 47,
+      "question": "Trong tế bào, các bào quan có 2 lớp màng bao bọc bao gồm",
+      "options": {
+        "A": "nhân, ribosome, lysosome.",
+        "B": "nhân, ti thể, lục lạp.",
+        "C": "ribosome, ti thể, lục lạp.",
+        "D": "lysosome, ti thể, peroxysome."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 48,
+      "question": "Trong tế bào, các bào quan chỉ có 1 lớp màng bao bọc là",
+      "options": {
+        "A": "ti thể, lục lạp.",
+        "B": "ribosome, lysosome.",
+        "C": "lysosome, peroxysome.",
+        "D": "peroxysome, ribosome."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Ti thể và lục lạp có màng kép; ribosome không có màng."
+    },
+    {
+      "id": 49,
+      "question": "Trong tế bào, bào quan không có màng bao bọc là",
+      "options": { "A": "lysosome.", "B": "peroxysome.", "C": "glyoxysome.", "D": "ribosome." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 50,
+      "question": "Điều nào sau đây là chức năng chính của ti thể?",
+      "options": {
+        "A": "Chuyển hóa năng lượng trong các hợp chất hữu cơ thành ATP cung cấp cho tế bào hoạt động.",
+        "B": "Tổng hợp các chất để cấu tạo nên tế bào và cơ thể.",
+        "C": "Tạo ra nhiều sản phẩm trung gian cung cấp cho quá trình tổng hợp các chất.",
+        "D": "Phân hủy các chất độc hại cho tế bào."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 51,
+      "question": "Đặc điểm nào sau đây không phải của ti thể?",
+      "options": {
+        "A": "Hình dạng, kích thước, số lượng ti thể ở các tế bào là khác nhau.",
+        "B": "Trong ti thể có chứa DNA và ribosome.",
+        "C": "Màng trong của ti thể chứa hệ enzyme hô hấp.",
+        "D": "Ti thể được bao bọc bởi 2 lớp màng trơn nhẵn."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Màng trong của ti thể gấp nếp tạo mào, không trơn nhẵn."
+    },
+    {
+      "id": 52,
+      "question": "Granum là cấu trúc có trong bào quan",
+      "options": { "A": "ti thể.", "B": "trung thể.", "C": "lục lạp.", "D": "lysosome." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 53,
+      "question": "Lục lạp có chức năng nào sau đây?",
+      "options": {
+        "A": "Chuyển hóa năng lượng ánh sáng thành năng lượng hóa năng trong các hợp chất hữu cơ.",
+        "B": "Đóng gói, vận chuyển các sản phẩm hữu cơ ra ngoài tế bào.",
+        "C": "Chuyển hóa đường và phân hủy chất độc hại trong cơ thể.",
+        "D": "Tham gia vào quá trình tổng hợp và vận chuyển lipid."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 54,
+      "question": "Loại tế bào có khả năng quang hợp là",
+      "options": {
+        "A": "tế bào vi khuẩn lam.",
+        "B": "tế bào nấm rơm.",
+        "C": "tế bào trùng amip.",
+        "D": "tế bào động vật."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 55,
+      "question": "Trong các yếu tố cấu tạo sau đây, yếu tố nào có chứa diệp lục?",
+      "options": {
+        "A": "màng trong của lục lạp.",
+        "B": "màng của thylakoid.",
+        "C": "màng ngoài của lục lạp.",
+        "D": "chất nền của lục lạp."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 56,
+      "question": "Trong quá trình phát triển của nòng nọc có giai đoạn đứt đuôi để trở thành ếch. Bào quan chứa enzyme phân giải làm nhiệm vụ tiêu hủy tế bào đuôi là",
+      "options": { "A": "lưới nội chất.", "B": "bộ máy Golgi.", "C": "lysosome.", "D": "ribosome." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 57,
+      "question": "Cho các phát biểu sau về lysosome. Phát biểu nào sai?",
+      "options": {
+        "A": "Lysosome được bao bọc bởi lớp màng kép.",
+        "B": "Lysosome chỉ có ở tế bào động vật.",
+        "C": "Lysosome chứa nhiều enzyme thủy phân.",
+        "D": "Lysosome có chức năng phân hủy tế bào già và tế bào bị tổn thương."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Lysosome chỉ có một lớp màng đơn."
+    },
+    {
+      "id": 58,
+      "question": "Testosterone là hormone sinh dục nam có bản chất là lipid. Bào quan làm nhiệm vụ tổng hợp lipid để phục vụ quá trình tạo hormone này là",
+      "options": { "A": "lưới nội chất hạt.", "B": "ribosome.", "C": "lưới nội chất trơn.", "D": "bộ máy Golgi." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 59,
+      "question": "Cho các nhận định sau về không bào, nhận định nào sai?",
+      "options": {
+        "A": "Không bào ở tế bào thực vật có chứa các chất dự trữ, sắc tố, ion khoáng và dịch hữu cơ...",
+        "B": "Không bào được tạo ra từ hệ thống lưới nội chất và bộ máy Golgi.",
+        "C": "Không bào được bao bọc bởi lớp màng kép.",
+        "D": "Không bào tiêu hóa ở động vật nguyên sinh khá phát triển."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Không bào chỉ có màng đơn."
+    },
+    {
+      "id": 60,
+      "question": "Cho các đặc điểm về thành phần và cấu tạo màng sinh chất:\n(1) Lớp kép phospholipid có các phân tử protein xen giữa.\n(2) Liên kết với các phân tử protein và lipid còn có các phân tử carbohydrate.\n(3) Các phân tử phospholipid và protein thường xuyên chuyển động quanh vị trí nhất định của màng.\n(4) Xen giữa các phân tử phospholipid còn có các phân tử cholesterol.\n(5) Xen giữa các phân tử phospholipid là các phân tử glycoprotein.\nCó mấy đặc điểm đúng theo mô hình khảm – động của màng sinh chất?",
+      "options": { "A": "2", "B": "3", "C": "4", "D": "5" },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "(5) sai: glycoprotein là nhóm protein bám màng, nằm bên ngoài chứ không xen giữa lớp phospholipid."
+    },
+    {
+      "id": 61,
+      "question": "Màng sinh chất có cấu trúc động là nhờ",
+      "options": {
+        "A": "các phân tử phospholipid và protein thường xuyên dịch chuyển.",
+        "B": "màng thường xuyên chuyển động nên màng có cấu trúc động.",
+        "C": "tế bào thường xuyên chuyển động nên màng có cấu trúc động.",
+        "D": "các phân tử protein và cholesterol thường xuyên chuyển động."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 62,
+      "question": "Các lỗ nhỏ trên màng sinh chất",
+      "options": {
+        "A": "do sự tiếp giáp của hai lớp màng sinh chất.",
+        "B": "được hình thành trong các phân tử protein nằm trong suốt chiều dài của chúng.",
+        "C": "là các lỗ nhỏ hình thành trong các phân tử lipid.",
+        "D": "là nơi duy nhất vận chuyển các chất qua màng tế bào."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 63,
+      "question": "Ở tế bào thực vật và tế bào nấm, bên ngoài màng sinh chất còn có",
+      "options": { "A": "chất nền ngoại bào.", "B": "lông và roi.", "C": "thành tế bào.", "D": "màng nhầy." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 64,
+      "question": "Chức năng nào sau đây không phải của màng sinh chất?",
+      "options": {
+        "A": "Sinh tổng hợp protein để tiết ra ngoài.",
+        "B": "Mang các dấu chuẩn đặc trưng cho tế bào.",
+        "C": "Tiếp nhận và di truyền thông tin vào trong tế bào.",
+        "D": "Thực hiện trao đổi chất giữa tế bào với môi trường."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 65,
+      "question": "Thành tế bào thực vật không có chức năng",
+      "options": {
+        "A": "bảo vệ, chống sức trương của nước làm vỡ tế bào.",
+        "B": "quy định khả năng sinh sản và sinh trưởng của tế bào.",
+        "C": "quy định hình dạng, kích thước của tế bào.",
+        "D": "giúp các tế bào ghép nối và liên lạc với nhau bằng cầu sinh chất."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 66,
+      "question": "Không bào lớn, chứa các ion khoáng và chất hữu cơ tạo nên áp suất thẩm thấu lớn có ở loại tế bào nào sau đây?",
+      "options": { "A": "tế bào lông hút.", "B": "tế bào lá cây.", "C": "tế bào cánh hoa.", "D": "tế bào thân cây." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 67,
+      "question": "Không bào tiêu hóa phát triển mạnh ở",
+      "options": { "A": "người.", "B": "lúa.", "C": "trùng giày.", "D": "nấm men." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 68,
+      "question": "Cholesterol có ở màng sinh chất của tế bào",
+      "options": { "A": "vi khuẩn.", "B": "nấm.", "C": "động vật.", "D": "thực vật." },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 69,
+      "question": "Màng sinh chất là một cấu trúc khảm động là vì",
+      "options": {
+        "A": "các phân tử cấu tạo nên màng có thể di chuyển trong phạm vi màng.",
+        "B": "được cấu tạo bởi nhiều loại chất hữu cơ khác nhau.",
+        "C": "phải bao bọc xung quanh tế bào.",
+        "D": "gắn kết chặt chẽ với khung tế bào."
+      },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 70,
+      "question": "Trong cơ thể người, tế bào có lưới nội chất hạt phát triển mạnh nhất là tế bào",
+      "options": { "A": "hồng cầu.", "B": "bạch cầu.", "C": "biểu bì.", "D": "cơ." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 71,
+      "question": "Các tế bào sau trong cơ thể người, tế bào có nhiều ti thể nhất là tế bào",
+      "options": { "A": "hồng cầu.", "B": "cơ tim.", "C": "biểu bì.", "D": "xương." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 72,
+      "question": "Các tế bào sau trong cơ thể người, tế bào có nhiều lysosome nhất là tế bào",
+      "options": { "A": "hồng cầu.", "B": "bạch cầu.", "C": "thần kinh.", "D": "cơ." },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 73,
+      "question": "Các bào quan nào sau đây có khả năng tổng hợp ATP cho các hoạt động sống?",
+      "options": {
+        "A": "Ti thể, peroxysome.",
+        "B": "Lục lạp, nhân.",
+        "C": "Ti thể, lục lạp.",
+        "D": "Lưới nội chất, Golgi."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 74,
+      "question": "Sau khi được hình thành, phân tử mRNA trong nhân được vận chuyển ra tế bào chất thông qua bộ phận nào?",
+      "options": { "A": "Lỗ màng nhân.", "B": "Màng nhân.", "C": "Ribosome.", "D": "Lưới nội chất." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 75,
+      "question": "Những bào quan nào sau đây chỉ có ở tế bào thực vật, không có ở tế bào động vật?",
+      "options": {
+        "A": "Lục lạp, lưới nội chất trơn, không bào.",
+        "B": "Thành tế bào, lưới nội chất, ti thể.",
+        "C": "Lysosome, ti thể, không bào.",
+        "D": "Thành tế bào, lục lạp, không bào trung tâm."
+      },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 76,
+      "question": "Sử dụng lysine đánh dấu để theo dõi sự di chuyển của một loại enzyme sau khi tiêm vào tế bào. Kết quả quan sát cho thấy, 10 phút sau khi tiêm, enzyme có mặt ở (1), sau hơn 3 phút nữa enzyme có mặt ở (2) và sau 180 phút thì enzyme xuất hiện và định khu ở (3). Các cấu trúc (1), (2) và (3) lần lượt là",
+      "options": {
+        "A": "ribosome, lưới nội chất, lysosome.",
+        "B": "lưới nội chất hạt, bộ máy Golgi, lysosome.",
+        "C": "lưới nội chất, bộ máy Golgi, lysosome.",
+        "D": "lưới nội chất, lysosome, màng sinh chất."
+      },
+      "answer": "B",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 77,
+      "question": "Sự xoang hoá của tế bào chất ở tế bào nhân thực là do",
+      "options": {
+        "A": "hệ thống vi sợi và vi ống.",
+        "B": "hệ thống lưới nội chất.",
+        "C": "hệ thống nội màng.",
+        "D": "hệ thống ống và túi."
+      },
+      "answer": "C",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 78,
+      "question": "Trong cấu trúc của màng sinh chất, loại protein có chức năng nào sau đây chiếm tỉ lệ nhiều nhất?",
+      "options": { "A": "Vận chuyển.", "B": "Hormone.", "C": "Enzyme.", "D": "Thụ thể." },
+      "answer": "A",
+      "category": "TẾ BÀO NHÂN THỰC"
+    },
+    {
+      "id": 79,
+      "question": "Trong các phát biểu sau, có bao nhiêu phát biểu không đúng khi nói về khung xương tế bào?\n(1) Khung xương tế bào gồm một mạng lưới các sợi trải rộng toàn bộ tế bào chất.\n(2) Là chỗ neo hay chỗ bám cho nhiều bào quan và nhiều enzyme trong bào tương.\n(3) Sự thay đổi vị trí và vận động hạn chế của các phần tế bào có liên quan đến khung xương tế bào.\n(4) Cấu trúc khung xương tế bào rất biến động.",
+      "options": { "A": "1.", "B": "2.", "C": "3.", "D": "0." },
+      "answer": "D",
+      "category": "TẾ BÀO NHÂN THỰC",
+      "explanation": "Trong sách câu này có nhiều dấu khoanh chồng nhau (A, C, D) — cả 4 ý đều được đánh dấu đúng nên đáp án là D (0 phát biểu sai). Nên hỏi lại giáo viên."
+    },
+    {
+      "id": 80,
+      "type": "truefalse",
+      "question": "Khi nói về cấu tạo chung của màng sinh chất",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN THỰC",
+      "statements": [
+        { "key": "a", "text": "Màng sinh chất gồm các phân tử phospholipid và protein thường xuyên chuyển động.", "answer": true },
+        { "key": "b", "text": "Thành phần protein màng gồm hai loại là protein bám màng và protein xuyên màng.", "answer": true },
+        { "key": "c", "text": "Tính “động” của màng sinh chất chỉ do các phân tử protein có khả năng chuyển động.", "answer": false, "explanation": "Cả phospholipid lẫn protein đều chuyển động, không chỉ riêng protein." },
+        { "key": "d", "text": "Nhiều phân tử phospholipid nằm xen kẽ với các phân tử cholesterol giúp tăng tính ổn định của màng.", "answer": false }
+      ]
+    },
+    {
+      "id": 81,
+      "type": "truefalse",
+      "question": "Khi nói về đặc điểm của tế bào nhân thực",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN THỰC",
+      "statements": [
+        { "key": "a", "text": "Nhân tế bào là trung tâm điều khiển mọi hoạt động sống của tế bào.", "answer": true },
+        { "key": "b", "text": "Các thành phần của màng tế bào (glycoprotein, lipoprotein, các protein xuyên màng) đều được tổng hợp từ lưới nội chất hạt.", "answer": false },
+        { "key": "c", "text": "Bộ máy Golgi là nơi tổng hợp các chất dinh dưỡng cho tế bào.", "answer": false, "explanation": "Bộ máy Golgi chỉ đóng gói, chế biến và phân phối sản phẩm, không tổng hợp chất dinh dưỡng." },
+        { "key": "d", "text": "Một trong những chức năng của lysosome là tiêu huỷ tế bào cần thiết cho sự biệt hoá tế bào và quá trình biến thái của cơ thể sinh vật.", "answer": true }
+      ]
+    },
+    {
+      "id": 82,
+      "type": "truefalse",
+      "question": "Dựa vào hình cấu trúc tế bào trong sách (các cấu trúc được kí hiệu A–G)",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN THỰC",
+      "statements": [
+        { "key": "a", "text": "Cấu trúc G (nhân) là nơi tổng hợp các chuỗi rRNA để lắp ráp tạo nên ribosome.", "answer": true },
+        { "key": "b", "text": "Cấu trúc F (lưới nội chất hạt) có chức năng tổng hợp các loại lipid, chuyển hóa đường và khử độc cho tế bào.", "answer": false, "explanation": "Đó là chức năng của lưới nội chất trơn." },
+        { "key": "c", "text": "Cấu trúc E (ti thể) tổng hợp các protein mà mạch khuôn không được mã hóa bởi gene trong nhân.", "answer": true },
+        { "key": "d", "text": "Nếu tế bào thần kinh của người trưởng thành bị nhiễm thuốc paclitaxel gây ức chế sự phân giải cấu trúc C (trung thể) sẽ cản trở sự co ngắn của thoi phân bào trong kì sau, chu kì tế bào ngừng lại.", "answer": false, "explanation": "Tế bào thần kinh người trưởng thành không phân chia nên không có thoi phân bào." }
+      ]
+    },
+    {
+      "id": 83,
+      "type": "truefalse",
+      "question": "Dựa vào biểu đồ số lượng bào quan (ti thể, ribosome, lông, lysosome) của hai loại tế bào người A và B trong sách",
+      "category": "ĐÚNG – SAI: TẾ BÀO NHÂN THỰC",
+      "statements": [
+        { "key": "a", "text": "Tế bào A là tế bào chuyên tiết enzyme tiêu hóa vì có nhiều lysosome.", "answer": false, "explanation": "Lysosome không phải nơi tổng hợp/tiết enzyme tiêu hóa ra ngoài; nhiều lysosome gợi ý tế bào thực bào." },
+        { "key": "b", "text": "Tế bào B là tế bào có chức năng liên quan đến tiêu hóa.", "answer": false },
+        { "key": "c", "text": "Tế bào A có thể là bạch cầu vì nó có nhiều lysosome.", "answer": true },
+        { "key": "d", "text": "Tế bào B có thể là biểu mô lót hệ thống hô hấp ở người, vì nó có nhiều lông.", "answer": true }
+      ]
+    },
+    {
+      "id": 84,
+      "question": "Các chất được vận chuyển qua màng tế bào thường ở dạng",
+      "options": { "A": "hòa tan trong dung môi.", "B": "thể rắn.", "C": "thể nguyên tử.", "D": "thể khí." },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 85,
+      "question": "Nước được vận chuyển qua màng tế bào nhờ",
+      "options": {
+        "A": "sự biến dạng của màng tế bào.",
+        "B": "bơm protein và tiêu tốn ATP.",
+        "C": "sự khuếch tán của các ion qua màng.",
+        "D": "kênh protein là “aquaporin”."
+      },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 86,
+      "question": "Các chất không phân cực được vận chuyển vào trong tế bào qua",
+      "options": {
+        "A": "kênh protein đặc biệt.",
+        "B": "các lỗ trên màng.",
+        "C": "lớp kép photpholipid.",
+        "D": "kênh protein xuyên màng."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 87,
+      "question": "Trong các nhóm chất sau, nhóm chất nào được vận chuyển vào trong tế bào bằng cách khuếch tán đơn giản?",
+      "options": {
+        "A": "Nhóm chất tan phân cực và có kích thước nhỏ.",
+        "B": "Nhóm chất tan phân cực và có kích thước lớn.",
+        "C": "Nhóm chất tan không phân cực và có kích thước nhỏ.",
+        "D": "Nhóm chất tan không phân cực và có kích thước lớn."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 88,
+      "question": "Chất O₂, CO₂ đi qua màng tế bào bằng phương thức nào?",
+      "options": {
+        "A": "Khuếch tán đơn giản.",
+        "B": "Nhờ sự biến dạng của màng tế bào.",
+        "C": "Nhờ kênh protein đặc biệt.",
+        "D": "Vận chuyển chủ động."
+      },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 89,
+      "question": "Nhập bào là phương thức vận chuyển",
+      "options": {
+        "A": "chất có kích thước nhỏ và mang điện.",
+        "B": "chất có kích thước nhỏ và phân cực.",
+        "C": "chất có kích thước nhỏ và không tan trong nước.",
+        "D": "chất có kích thước lớn."
+      },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 90,
+      "question": "Trong nhiều trường hợp, sự vận chuyển qua màng tế bào phải sử dụng “chất mang”. “Chất mang” chính là các phân tử nào?",
+      "options": { "A": "Protein xuyên màng.", "B": "Phospholipid.", "C": "Protein bám màng.", "D": "Cholesterol." },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 91,
+      "question": "Cho các ý sau (với chất A là chất có khả năng khuếch tán qua màng tế bào):\n(1) Chênh lệch nồng độ của chất A ở trong và ngoài màng.\n(2) Kích thước, hình dạng và đặc tính hóa học của chất A.\n(3) Đặc điểm cấu trúc của màng, nhu cầu của tế bào.\n(4) Kích thước và hình dạng của tế bào.\nTốc độ khuếch tán của chất A phụ thuộc vào những điều nào trên đây?",
+      "options": { "A": "(1), (2), (3)", "B": "(1), (2), (4)", "C": "(1), (3), (4)", "D": "(2), (3), (4)" },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 92,
+      "question": "Cơ chế vận chuyển các chất từ nơi có nồng độ thấp đến nơi có nồng độ cao là cơ chế",
+      "options": {
+        "A": "vận chuyển chủ động.",
+        "B": "vận chuyển thụ động.",
+        "C": "thẩm tách.",
+        "D": "thẩm thấu."
+      },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 93,
+      "question": "Cho các nhận định sau về việc vận chuyển các chất qua màng tế bào. Nhận định nào sai?",
+      "options": {
+        "A": "CO₂ và O₂ khuếch tán vào trong tế bào qua lớp kép phospholipid.",
+        "B": "Các phân tử nước thẩm thấu vào trong tế bào nhờ kênh protein đặc biệt là “aquaporin”.",
+        "C": "Các ion Na⁺, Ca⁺ vào trong tế bào bằng cách biến dạng của màng sinh chất.",
+        "D": "Glucose khuếch tán vào trong tế bào nhờ kênh protein xuyên màng."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG",
+      "explanation": "Các ion đi qua màng nhờ kênh protein, không phải nhờ biến dạng màng."
+    },
+    {
+      "id": 94,
+      "question": "Hiện tượng thẩm thấu là",
+      "options": {
+        "A": "sự khuếch tán của các chất qua màng.",
+        "B": "sự khuếch tán của các ion qua kênh aquaporin.",
+        "C": "sự khuếch tán của các phân tử nước qua màng.",
+        "D": "sự khuếch tán của chất tan qua màng."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 95,
+      "question": "Môi trường đẳng trương là môi trường có nồng độ chất tan",
+      "options": {
+        "A": "cao hơn nồng độ chất tan trong tế bào.",
+        "B": "bằng nồng độ chất tan trong tế bào.",
+        "C": "thấp hơn nồng độ chất tan trong tế bào.",
+        "D": "luôn ổn định."
+      },
+      "answer": "B",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 96,
+      "question": "Trong cấu trúc của màng sinh chất, loại protein giữ chức năng nào dưới đây chiếm số lượng nhiều nhất?",
+      "options": { "A": "Cấu tạo.", "B": "Kháng thể.", "C": "Dự trữ.", "D": "Vận chuyển." },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 97,
+      "question": "Trong môi trường nhược trương, tế bào có nhiều khả năng sẽ bị vỡ ra là",
+      "options": { "A": "tế bào hồng cầu.", "B": "tế bào nấm men.", "C": "tế bào thực vật.", "D": "tế bào vi khuẩn." },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG",
+      "explanation": "Các tế bào còn lại đều có thành tế bào nên không bị vỡ."
+    },
+    {
+      "id": 98,
+      "question": "Cho các phương thức vận chuyển các chất sau:\n(1) Khuếch tán đơn giản\n(2) Khuếch tán tăng cường\n(3) Thẩm thấu\n(4) Nhờ kênh protein đặc hiệu và tiêu hao ATP\nTrong các phương thức trên, có mấy phương thức để đưa chất tan vào trong màng tế bào?",
+      "options": { "A": "1", "B": "2", "C": "3", "D": "4" },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG",
+      "explanation": "(3) thẩm thấu là vận chuyển phân tử nước, không phải chất tan."
+    },
+    {
+      "id": 99,
+      "question": "Sự vận chuyển chủ động và xuất nhập bào luôn tiêu hao ATP vì",
+      "options": {
+        "A": "tế bào chủ động lấy các chất nên phải mất năng lượng.",
+        "B": "phải sử dụng chất mang để tiến hành vận chuyển.",
+        "C": "vận chuyển ngược chiều nồng độ hoặc cần có sự biến dạng của màng sinh chất.",
+        "D": "các chất được vận chuyển có năng lượng lớn."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 100,
+      "question": "Các chất thải, chất độc hại thường được đưa ra khỏi tế bào theo phương thức vận chuyển:\n(1) Thẩm thấu\n(2) Khuếch tán\n(3) Vận chuyển chủ động\nPhương án trả lời đúng là:",
+      "options": { "A": "(1), (2).", "B": "(1), (3).", "C": "(2), (3).", "D": "(3)." },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 101,
+      "question": "Cho các hoạt động chuyển hóa sau:\n(1) Hấp thụ và tiêu hóa thức ăn\n(2) Dẫn truyền xung thần kinh\n(3) Bài tiết chất độc hại\n(4) Hô hấp\nCó mấy hoạt động cần sự tham gia của vận chuyển chủ động?",
+      "options": { "A": "1", "B": "2", "C": "3", "D": "4" },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 102,
+      "question": "Co nguyên sinh là hiện tượng",
+      "options": {
+        "A": "cả tế bào co lại.",
+        "B": "màng nguyên sinh bị dãn ra.",
+        "C": "khối nguyên sinh chất của tế bào bị co lại.",
+        "D": "nhân tế bào co lại làm cho thể tích của tế bào bị thu nhỏ lại."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 103,
+      "question": "Khi ở môi trường ưu trương, vì sao tế bào bị co nguyên sinh?",
+      "options": {
+        "A": "Chất tan khuếch tán từ tế bào ra môi trường.",
+        "B": "Chất tan khuếch tán từ môi trường vào tế bào.",
+        "C": "Nước thẩm thấu từ môi trường vào tế bào.",
+        "D": "Nước thẩm thấu từ tế bào ra môi trường."
+      },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 104,
+      "question": "Mục đích của thí nghiệm co nguyên sinh là để xác định:\n(1) tế bào đang sống hay đã chết\n(2) kích thước của tế bào lớn hay bé\n(3) khả năng trao đổi chất của tế bào mạnh hay yếu\n(4) tế bào thuộc mô nào trong cơ thể\nPhương án đúng trong các phương án trên là",
+      "options": { "A": "(1), (2)", "B": "(2), (3)", "C": "(3), (4)", "D": "(1), (3)" },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 105,
+      "question": "Người ta dựa vào hiện tượng co nguyên sinh và phản co nguyên sinh của tế bào thực vật để",
+      "options": {
+        "A": "tìm hiểu các thành phần chính của tế bào.",
+        "B": "chứng minh khả năng vận chuyển chủ động của tế bào.",
+        "C": "xác định tế bào thực vật còn sống hay đã chết.",
+        "D": "tìm hiểu khả năng vận động của tế bào."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 106,
+      "question": "Tế bào đã chết thì không còn hiện tượng co nguyên sinh vì",
+      "options": {
+        "A": "màng tế bào đã bị phá vỡ.",
+        "B": "tế bào chất đã bị biến tính.",
+        "C": "nhân tế bào đã bị phá vỡ.",
+        "D": "màng tế bào không còn khả năng thấm chọn lọc."
+      },
+      "answer": "D",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 107,
+      "question": "Cho các nhận định sau về phương thức vận chuyển các chất qua màng tế bào. Nhận định nào sai?",
+      "options": {
+        "A": "Sự vận chuyển các chất qua màng tế bào chủ yếu nhờ phương thức vận chuyển thụ động.",
+        "B": "Xuất bào và nhập bào là kiểu vận chuyển các chất thông qua sự biến dạng của màng sinh chất.",
+        "C": "Vận chuyển thụ động là phương thức vận chuyển các chất không tiêu tốn năng lượng.",
+        "D": "Vận chuyển chủ động là phương thức vận chuyển cần năng lượng để vận chuyển các chất từ nơi có nồng độ thấp đến nơi có nồng độ cao."
+      },
+      "answer": "A",
+      "category": "VẬN CHUYỂN QUA MÀNG",
+      "explanation": "Vận chuyển qua màng chủ yếu là vận chuyển chủ động."
+    },
+    {
+      "id": 108,
+      "question": "Khi cho tế bào hồng cầu vào nước cất, hiện tượng gì xảy ra?",
+      "options": {
+        "A": "Tế bào hồng cầu không thay đổi.",
+        "B": "Tế bào hồng cầu nhỏ đi.",
+        "C": "Tế bào hồng cầu to ra và bị vỡ.",
+        "D": "Tế bào hồng cầu lúc đầu to ra, lúc sau nhỏ lại."
+      },
+      "answer": "C",
+      "category": "VẬN CHUYỂN QUA MÀNG"
+    },
+    {
+      "id": 109,
+      "type": "truefalse",
+      "question": "Dựa vào hình trong sách mô tả ba hình thức vận chuyển qua màng, kí hiệu (a), (b), (c)",
+      "category": "ĐÚNG – SAI: VẬN CHUYỂN QUA MÀNG",
+      "statements": [
+        { "key": "a", "text": "Ở hình thức (a) tốc độ vận chuyển phụ thuộc chủ yếu vào sự chênh lệch nồng độ chất tan.", "answer": true },
+        { "key": "b", "text": "Ở hình thức (b) tốc độ vận chuyển phụ thuộc chủ yếu vào số lượng kênh và thường có hiện tượng bão hòa kênh protein.", "answer": true },
+        { "key": "c", "text": "Ở hình thức (c) cần có sự biến dạng của màng sinh chất và không tiêu tốn năng lượng ATP.", "answer": false, "explanation": "Hình thức (c) có tiêu tốn ATP." },
+        { "key": "d", "text": "Ở động vật, cholesterol được vận chuyển trong máu dưới dạng lipoprotein, các lipoprotein này có thể được đưa vào tế bào bằng hình thức (c).", "answer": false, "explanation": "Lipoprotein được đưa vào tế bào bằng thực bào (nhập bào), không phải hình thức (c)." }
+      ]
+    },
+    {
+      "id": 110,
+      "type": "truefalse",
+      "question": "Dựa vào hình trong sách về quá trình vận chuyển vật chất qua màng sinh chất, kí hiệu (d), (e), (g)",
+      "category": "ĐÚNG – SAI: VẬN CHUYỂN QUA MÀNG",
+      "statements": [
+        { "key": "a", "text": "Hình (d) là khi tế bào ở trong môi trường nhược trương.", "answer": false, "explanation": "Hình (d) là môi trường ưu trương." },
+        { "key": "b", "text": "Hình (e) là khi tế bào ở trong môi trường đẳng trương.", "answer": true },
+        { "key": "c", "text": "Hình (g) là khi tế bào ở trong môi trường ưu trương.", "answer": false, "explanation": "Hình (g) là môi trường nhược trương." },
+        { "key": "d", "text": "Nước được di chuyển nhờ sự chênh lệch áp suất thẩm thấu ở hai bên màng tế bào.", "answer": true }
+      ]
+    },
+    {
+      "id": 111,
+      "type": "truefalse",
+      "question": "Một tế bào nhân tạo có màng bán thấm và chứa dung dịch lỏng (0,03M sucrose; 0,02M glucose) được ngâm vào cốc chứa dung dịch (0,01M sucrose; 0,01M glucose; 0,01M fructose). Màng bán thấm chỉ cho nước và đường đơn đi qua nhưng không cho đường đôi đi qua. Khi nói về chiều vận chuyển các chất:",
+      "category": "ĐÚNG – SAI: VẬN CHUYỂN QUA MÀNG",
+      "statements": [
+        { "key": "a", "text": "Sucrose đi từ ngoài vào trong tế bào.", "answer": false, "explanation": "Sucrose là đường đôi, không đi qua được màng bán thấm." },
+        { "key": "b", "text": "Glucose đi từ trong tế bào ra ngoài.", "answer": true, "explanation": "Trong 0,02M > ngoài 0,01M nên glucose khuếch tán ra ngoài." },
+        { "key": "c", "text": "Fructose đi từ ngoài vào trong tế bào.", "answer": true, "explanation": "Ngoài 0,01M > trong 0M nên fructose đi vào." },
+        { "key": "d", "text": "Nước đi từ trong ra ngoài tế bào.", "answer": false, "explanation": "Nước đi từ nơi có nồng độ chất tan thấp đến nơi có nồng độ chất tan cao, tức từ ngoài vào trong." }
+      ]
+    },
+    {
+      "id": 112,
+      "type": "truefalse",
+      "question": "Dựa vào hai đồ thị A và B trong sách so sánh 2 con đường vận chuyển các phân tử ngoại bào: nhập bào nhờ thụ thể và ẩm bào (nuôi cấy tế bào động vật trong môi trường bổ sung protein A hoặc protein B ở các nồng độ khác nhau)",
+      "category": "ĐÚNG – SAI: VẬN CHUYỂN QUA MÀNG",
+      "statements": [
+        { "key": "a", "text": "Hai hình thức vận chuyển này đều nhờ biến dạng màng tế bào.", "answer": true },
+        { "key": "b", "text": "Hai hình thức này đều không tiêu tốn năng lượng ATP.", "answer": false, "explanation": "Cả hai đều tiêu tốn ATP." },
+        { "key": "c", "text": "Protein A được vận chuyển theo cơ chế nhập bào nhờ thụ thể.", "answer": true, "explanation": "Đồ thị A có hiện tượng bão hòa — dấu hiệu của cơ chế qua thụ thể." },
+        { "key": "d", "text": "Protein B được vận chuyển theo cơ chế ẩm bào.", "answer": true, "explanation": "Đồ thị B tuyến tính, không bão hòa — đặc trưng của ẩm bào." }
+      ]
+    },
+    {
+      "id": 113,
+      "question": "Thành phần nào của tế bào có vai trò tiếp nhận phân tử tín hiệu?",
+      "options": { "A": "Thụ thể.", "B": "Màng tế bào.", "C": "Tế bào chất.", "D": "Nhân tế bào." },
+      "answer": "A",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 114,
+      "question": "Sắp xếp các giai đoạn dưới đây sao cho phù hợp với quá trình truyền thông tin trong tế bào.\n(1) Giai đoạn truyền tín hiệu; (2) Giai đoạn tiếp nhận; (3) Giai đoạn đáp ứng.",
+      "options": {
+        "A": "(1) → (2) → (3)",
+        "B": "(2) → (1) → (3)",
+        "C": "(1) → (3) → (2)",
+        "D": "(2) → (3) → (1)"
+      },
+      "answer": "B",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 115,
+      "question": "Các tế bào thông tin với nhau chủ yếu bằng loại tín hiệu nào?",
+      "options": {
+        "A": "Tín hiệu hoá học.",
+        "B": "Tín hiệu vật lí.",
+        "C": "Tín hiệu sinh học.",
+        "D": "B và C đúng."
+      },
+      "answer": "A",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 116,
+      "question": "Điều nào sau đây là ý nghĩa của quá trình truyền tin giữa các tế bào?",
+      "options": {
+        "A": "Giúp các tế bào thực hiện quá trình trao đổi chất.",
+        "B": "Giúp điều hoà các hoạt động sống trong cơ thể.",
+        "C": "Giúp cơ thể thực hiện các hoạt động sống một cách chính xác.",
+        "D": "Giúp tế bào đáp ứng với các kích thích từ môi trường bên ngoài."
+      },
+      "answer": "C",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 117,
+      "question": "Hoạt động nào sau đây của tế bào khởi động cho quá trình truyền tin?",
+      "options": {
+        "A": "Phân tử tín hiệu này liên kết với protein thụ thể.",
+        "B": "Phân tử tín hiệu hoạt hoá chuỗi các phần tử truyền tin.",
+        "C": "Tế bào thực hiện phiên mã và dịch mã.",
+        "D": "Sự thay đổi hình dạng của thụ thể."
+      },
+      "answer": "A",
+      "category": "TRUYỀN TIN TẾ BÀO",
+      "explanation": "Trong sách câu này khoanh cả A và D — đáp án đúng là A: sự liên kết của phân tử tín hiệu với thụ thể mới là bước khởi động."
+    },
+    {
+      "id": 118,
+      "question": "Ở giai đoạn tiếp nhận của quá trình truyền tín hiệu trong tế bào diễn ra hoạt động nào?",
+      "options": {
+        "A": "Tế bào phát tín hiệu hoạt hoá đáp ứng tế bào.",
+        "B": "Phân tử tín hiệu liên kết vào thụ thể trên màng tế bào hoặc bên trong tế bào chất.",
+        "C": "Tạo enzyme giúp tế bào sửa chữa các sai sót.",
+        "D": "Một chuỗi các phản ứng sinh hoá diễn ra trong tế bào tạo thành con đường truyền tín hiệu."
+      },
+      "answer": "B",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 119,
+      "question": "Truyền tin giữa các tế bào là",
+      "options": {
+        "A": "sự truyền tín hiệu từ tế bào này sang tế bào khác thông qua phân tử tín hiệu để tạo ra các đáp ứng nhất định.",
+        "B": "sự truyền tín hiệu trong nội bộ tế bào thông qua các chuỗi phản ứng sinh hóa để tạo ra các đáp ứng nhất định.",
+        "C": "sự truyền tín hiệu từ não bộ đến các cơ quan trong cơ thể để đáp ứng các kích thích từ môi trường.",
+        "D": "sự truyền tín hiệu từ các tuyến nội tiết đến các cơ quan trong cơ thể để đáp ứng các kích thích từ môi trường."
+      },
+      "answer": "A",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 120,
+      "question": "Cho các trường hợp sau đây:\n(1) Một phân tử truyền tin bị sai hỏng.\n(2) Thụ thể không tiếp nhận phân tử tín hiệu.\n(3) Thụ thể tiếp nhận phân tử tín hiệu mạnh mẽ.\nTrong các trường hợp trên, số trường hợp chắc chắn không xảy ra sự đáp ứng tế bào là",
+      "options": { "A": "0.", "B": "1.", "C": "2.", "D": "3." },
+      "answer": "B",
+      "category": "TRUYỀN TIN TẾ BÀO",
+      "explanation": "Chỉ (2) chắc chắn không có đáp ứng. (1) truyền tin sai thì vẫn có thể có đáp ứng nhưng là đáp ứng sai."
+    },
+    {
+      "id": 121,
+      "question": "Trong quá trình truyền tin, sự đáp ứng tế bào có thể diễn ra",
+      "options": {
+        "A": "chỉ ở trong nhân.",
+        "B": "ở trong nhân hoặc trên màng tế bào.",
+        "C": "ở trong nhân hoặc trong tế bào chất.",
+        "D": "ở trong tế bào chất hoặc trên màng tế bào."
+      },
+      "answer": "C",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 122,
+      "question": "Thụ thể của hormone testosterone sẽ",
+      "options": {
+        "A": "nằm trên màng tế bào.",
+        "B": "nằm bên trong tế bào chất.",
+        "C": "nằm bên trong tế bào chất hoặc trong nhân.",
+        "D": "nằm trên màng tế bào hoặc bên trong tế bào chất."
+      },
+      "answer": "C",
+      "category": "TRUYỀN TIN TẾ BÀO"
+    },
+    {
+      "id": 123,
+      "type": "truefalse",
+      "question": "Mỗi thông tin dưới đây nói về truyền tin nội tiết là đúng hay sai?",
+      "category": "ĐÚNG – SAI: TRUYỀN TIN TẾ BÀO",
+      "statements": [
+        { "key": "a", "text": "Các yếu tố sinh trưởng được tiết ra kích thích sự sinh trưởng của các tế bào liền kề.", "answer": false, "explanation": "Đây là truyền tin cận tiết, không phải nội tiết." },
+        { "key": "b", "text": "Các phân tử hoà tan trong bào tương được vận chuyển qua cầu sinh chất giữa hai tế bào thực vật.", "answer": false, "explanation": "Đây là truyền tin trực tiếp." },
+        { "key": "c", "text": "Sự tiếp xúc giữa kháng nguyên và kháng thể.", "answer": false, "explanation": "Đây là truyền tin trực tiếp." },
+        { "key": "d", "text": "Tuyến yên sản xuất hormone sinh trưởng, hormone này đến kích thích sự phân chia và kéo dài tế bào xương, giúp phát triển xương.", "answer": true }
+      ]
+    },
+    {
+      "id": 124,
+      "type": "truefalse",
+      "question": "Mỗi tế bào chỉ đáp ứng với một hoặc một số tín hiệu nhất định",
+      "category": "ĐÚNG – SAI: TRUYỀN TIN TẾ BÀO",
+      "statements": [
+        { "key": "a", "text": "Thụ thể của tế bào chỉ có khả năng liên kết với một hoặc một số tín hiệu nhất định.", "answer": true },
+        { "key": "b", "text": "Thụ thể của tế bào chỉ có khả năng làm biến đổi một hoặc một số tín hiệu nhất định.", "answer": false },
+        { "key": "c", "text": "Thụ thể của tế bào chỉ có khả năng phân hủy một hoặc một số tín hiệu nhất định.", "answer": false },
+        { "key": "d", "text": "Thụ thể của tế bào chỉ có khả năng tổng hợp một hoặc một số tín hiệu nhất định.", "answer": false }
+      ]
+    },
+    {
+      "id": 125,
+      "type": "truefalse",
+      "question": "Khi mô tả về quá trình truyền thông tin giữa các tế bào",
+      "category": "ĐÚNG – SAI: TRUYỀN TIN TẾ BÀO",
+      "statements": [
+        { "key": "a", "text": "Các tế bào truyền thông tin với nhau thường ở gần nhau.", "answer": false, "explanation": "Có thể ở gần và ở xa nhau." },
+        { "key": "b", "text": "Các thụ thể giữ nguyên hình dạng khi liên kết với phân tử tín hiệu.", "answer": false, "explanation": "Thụ thể thay đổi hình dạng khi liên kết với phân tử tín hiệu." },
+        { "key": "c", "text": "Lipid màng bị biến đổi trong quá trình truyền tin.", "answer": false },
+        { "key": "d", "text": "Hoạt động enzyme trong tế bào chất hoặc sự tổng hợp RNA của tế bào nhận tín hiệu có thể biến đổi.", "answer": true }
+      ]
+    },
+    {
+      "id": 126,
+      "type": "truefalse",
+      "question": "Để tìm hiểu về đáp ứng tế bào dưới tác nhân là hormone insulin, bạn A tiến hành 2 thí nghiệm: Thí nghiệm 1 — cho tế bào gan (A) còn nguyên vẹn vào môi trường có chứa insulin và glucose. Thí nghiệm 2 — tiêm trực tiếp insulin vào tế bào gan (B) rồi cho vào môi trường có chứa glucose.",
+      "category": "ĐÚNG – SAI: TRUYỀN TIN TẾ BÀO",
+      "statements": [
+        { "key": "a", "text": "Glycogen chỉ xuất hiện ở 1 trong 2 tế bào.", "answer": true },
+        { "key": "b", "text": "Chỉ những tế bào có thụ thể màng để liên kết với insulin mới có thể gây đáp ứng tế bào chuyển glucose thành glycogen.", "answer": true },
+        { "key": "c", "text": "Tế bào (A) không xuất hiện glycogen vì trong tế bào không có thụ thể để liên kết với insulin nên không gây đáp ứng tế bào.", "answer": false, "explanation": "Tế bào (A) còn nguyên vẹn, có thụ thể màng nên vẫn xuất hiện glycogen." },
+        { "key": "d", "text": "Tế bào (B) có xuất hiện glycogen vì insulin liên kết với thụ thể màng và kích hoạt con đường truyền tín hiệu vào bên trong tế bào gây đáp ứng tế bào chuyển glucose thành glycogen.", "answer": false, "explanation": "Insulin tiêm thẳng vào trong tế bào không gặp thụ thể màng nên không gây đáp ứng." }
+      ]
+    },
+    {
+      "id": 127,
+      "question": "Đặc điểm nào sau đây không phải của enzyme?",
+      "options": {
+        "A": "Là hợp chất cao năng.",
+        "B": "Là chất xúc tác sinh học.",
+        "C": "Được tổng hợp trong các tế bào sống.",
+        "D": "Chỉ làm tăng tốc độ phản ứng mà không bị biến đổi sau phản ứng."
+      },
+      "answer": "A",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 128,
+      "question": "Các chất dưới đây chỉ được sinh ra trong tế bào sống mà không bị biến đổi sau phản ứng:\n(1) sucrase (2) protease (3) nuclease (4) lipid (5) amylase (6) sucrose (7) protein (8) nucleic acid (9) lipase (10) pepsin\nNhững chất nào trong các chất trên là enzyme?",
+      "options": {
+        "A": "(1), (2), (3), (4), (5)",
+        "B": "(1), (6), (7), (8), (9), (10)",
+        "C": "(1), (2), (3), (5), (9), (10)",
+        "D": "(1), (2), (3), (5), (9)"
+      },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 129,
+      "question": "Enzyme có bản chất là",
+      "options": { "A": "polysaccharide.", "B": "protein.", "C": "monosaccharide.", "D": "phospholipid." },
+      "answer": "B",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 130,
+      "question": "Nói về enzyme, phát biểu nào sau đây đúng?",
+      "options": {
+        "A": "Enzyme có thể có thành phần chỉ là protein hoặc protein kết hợp với các chất khác không phải là protein.",
+        "B": "Enzyme là thành phần không thể thiếu trong sản phẩm của phản ứng sinh hóa mà nó xúc tác.",
+        "C": "Enzyme làm tăng tốc độ phản ứng sinh hóa và nó sẽ bị phân hủy sau khi tham gia vào phản ứng.",
+        "D": "Ở động vật, enzyme do các tuyến nội tiết tiết ra."
+      },
+      "answer": "A",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 131,
+      "question": "Cơ chất là",
+      "options": {
+        "A": "chất tham gia cấu tạo enzyme.",
+        "B": "sản phẩm tạo ra từ các phản ứng do enzyme xúc tác.",
+        "C": "chất tham gia phản ứng do enzyme xúc tác.",
+        "D": "chất tạo ra do enzyme liên kết với cơ chất."
+      },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 132,
+      "question": "Vùng cấu trúc không gian đặc biệt của enzyme chuyên liên kết với cơ chất được gọi là",
+      "options": {
+        "A": "trung tâm điều khiển.",
+        "B": "trung tâm vận động.",
+        "C": "trung tâm phân tích.",
+        "D": "trung tâm hoạt động."
+      },
+      "answer": "D",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 133,
+      "question": "Hoạt động đầu tiên trong cơ chế tác động của enzyme là",
+      "options": {
+        "A": "tạo ra các sản phẩm trung gian.",
+        "B": "tạo ra phức hợp enzyme – cơ chất.",
+        "C": "tạo ra sản phẩm cuối cùng.",
+        "D": "giải phóng enzyme khỏi cơ chất."
+      },
+      "answer": "B",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 134,
+      "question": "Enzyme có đặc tính nào sau đây?",
+      "options": {
+        "A": "tính đa dạng.",
+        "B": "tính chuyên hóa.",
+        "C": "tính bền vững với nhiệt độ cao.",
+        "D": "hoạt tính yếu."
+      },
+      "answer": "B",
+      "category": "ENZYME – ATP",
+      "explanation": "Enzyme thường chỉ tác động lên một cơ chất đặc hiệu."
+    },
+    {
+      "id": 135,
+      "question": "Enzyme nào sau đây tham gia xúc tác quá trình phân giải protein?",
+      "options": { "A": "Amylase.", "B": "Sucrase.", "C": "Pepsin.", "D": "Maltase." },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 136,
+      "question": "Nói về trung tâm hoạt động của enzyme, có các phát biểu sau:\n(1) Là nơi liên kết chặt chẽ, cố định với cơ chất.\n(2) Là chỗ lõm hoặc khe hở trên bề mặt enzyme.\n(3) Có cấu hình không gian tương thích với cấu hình không gian cơ chất.\n(4) Mọi enzyme đều có trung tâm hoạt động giống nhau.\nTrong các phát biểu trên, những phát biểu đúng là",
+      "options": { "A": "(1), (2), (3).", "B": "(1), (4).", "C": "(2), (3), (4).", "D": "(2), (3)." },
+      "answer": "D",
+      "category": "ENZYME – ATP",
+      "explanation": "(1) sai vì liên kết chỉ tạm thời, không cố định. (4) sai vì trung tâm hoạt động của các enzyme khác nhau."
+    },
+    {
+      "id": 137,
+      "question": "Cơ chế hoạt động của enzyme có thể tóm tắt thành một số bước sau:\n(1) Tạo ra các sản phẩm trung gian.\n(2) Tạo nên phức hợp enzyme – cơ chất.\n(3) Tạo sản phẩm cuối cùng và giải phóng enzyme.\nTrình tự các bước là",
+      "options": {
+        "A": "(2) → (1) → (3)",
+        "B": "(2) → (3) → (1)",
+        "C": "(1) → (2) → (3)",
+        "D": "(1) → (3) → (2)"
+      },
+      "answer": "A",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 138,
+      "question": "Phần lớn enzyme trong cơ thể có hoạt tính cao nhất ở khoảng giá trị của độ pH nào sau đây?",
+      "options": { "A": "pH = 2 – 3.", "B": "pH = 4 – 5.", "C": "pH = 6 – 8.", "D": "pH > 8." },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 139,
+      "question": "Nói về hoạt tính của enzyme, phát biểu nào sau đây không đúng?",
+      "options": {
+        "A": "Hoạt tính của enzyme luôn tăng tỉ lệ thuận với nồng độ cơ chất.",
+        "B": "Một số chất hóa học có thể ức chế sự hoạt động của enzyme.",
+        "C": "Một số chất hóa học khi liên kết với enzyme làm tăng hoạt tính của enzyme.",
+        "D": "Với một lượng cơ chất không đổi, khi nồng độ enzyme càng cao thì hoạt tính của enzyme càng cao."
+      },
+      "answer": "A",
+      "category": "ENZYME – ATP",
+      "explanation": "Hoạt tính chỉ tăng đến một giới hạn nhất định rồi dừng lại."
+    },
+    {
+      "id": 140,
+      "question": "Tế bào có thể tự điều chỉnh quá trình chuyển hóa vật chất bằng cách nào?",
+      "options": {
+        "A": "Điều khiển hoạt tính của enzyme bằng cách tăng nhiệt độ.",
+        "B": "Điều khiển hoạt tính của enzyme bằng các chất hoạt hóa hay ức chế.",
+        "C": "Điều khiển hoạt tính của enzyme bằng cách giảm nhiệt độ.",
+        "D": "Điều khiển hoạt tính của enzyme bằng các chất tham gia phản ứng."
+      },
+      "answer": "B",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 141,
+      "question": "“Sốt” là phản ứng tự vệ của cơ thể. Tuy nhiên, khi sốt cao quá 38,5°C thì cần phải tích cực hạ sốt vì một trong các nguyên nhân nào sau đây?",
+      "options": {
+        "A": "Nhiệt độ cao quá sẽ làm cơ thể nóng bức, khó chịu.",
+        "B": "Nhiệt độ cao quá làm tăng hoạt tính của enzyme dẫn đến tăng tốc độ phản ứng sinh hóa quá mức.",
+        "C": "Nhiệt độ cao quá sẽ gây tổn thương mạch máu.",
+        "D": "Nhiệt độ cao quá gây biến tính, làm mất hoạt tính của enzyme trong cơ thể."
+      },
+      "answer": "D",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 142,
+      "question": "Thành phần cơ bản của enzyme là",
+      "options": { "A": "lipid.", "B": "nucleic acid.", "C": "carbohydrate.", "D": "protein." },
+      "answer": "D",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 143,
+      "question": "Năng lượng chủ yếu của tế bào tồn tại",
+      "options": {
+        "A": "ở dạng tiềm ẩn trong các liên kết hóa học.",
+        "B": "dưới dạng nhiệt.",
+        "C": "dưới dạng điện năng.",
+        "D": "dưới dạng hoặc hóa năng hoặc điện năng."
+      },
+      "answer": "A",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 144,
+      "question": "Nói về ATP, phát biểu nào sau đây không đúng?",
+      "options": {
+        "A": "Là một hợp chất cao năng.",
+        "B": "Là đồng tiền năng lượng của tế bào.",
+        "C": "Là hợp chất chứa nhiều năng lượng nhất trong tế bào.",
+        "D": "Được sinh ra trong quá trình chuyển hóa vật chất và sử dụng trong các hoạt động sống của tế bào."
+      },
+      "answer": "C",
+      "category": "ENZYME – ATP",
+      "explanation": "Lipid mới là hợp chất chứa nhiều năng lượng nhất."
+    },
+    {
+      "id": 145,
+      "question": "ATP được cấu tạo từ 3 thành phần là",
+      "options": {
+        "A": "adenine, đường ribose, 2 nhóm phosphate.",
+        "B": "adenine, đường deoxyribose, 3 nhóm phosphate.",
+        "C": "adenine, đường ribose, 3 nhóm phosphate.",
+        "D": "adenine, đường deoxyribose, 1 nhóm phosphate."
+      },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 146,
+      "question": "Cho các phân tử: (1) ATP (2) ADP (3) AMP (4) N₂O\nNhững phân tử mang liên kết cao năng là:",
+      "options": { "A": "(1), (2).", "B": "(1), (3).", "C": "(1), (2), (3).", "D": "(1), (2), (3), (4)." },
+      "answer": "A",
+      "category": "ENZYME – ATP",
+      "explanation": "ATP có 2 liên kết cao năng, ADP có 1, AMP có 0."
+    },
+    {
+      "id": 147,
+      "question": "Số liên kết cao năng có trong 1 phân tử ATP là",
+      "options": { "A": "3 liên kết.", "B": "2 liên kết.", "C": "4 liên kết.", "D": "1 liên kết." },
+      "answer": "B",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 148,
+      "question": "Liên kết P ~ P ở trong phân tử ATP rất dễ bị phá vỡ để giải phóng năng lượng, nguyên nhân là do",
+      "options": {
+        "A": "phân tử ATP là chất giàu năng lượng.",
+        "B": "phân tử ATP có chứa 3 nhóm phosphate.",
+        "C": "các nhóm phosphate đều tích điện âm nên đẩy nhau.",
+        "D": "đây là liên kết mạnh."
+      },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 149,
+      "question": "Trong tế bào, năng lượng ATP được sử dụng vào các việc chính như:\n(1) Phân hủy các chất hóa học cần thiết cho cơ thể\n(2) Tổng hợp nên các chất hóa học cần thiết cho tế bào\n(3) Vận chuyển các chất qua màng\n(4) Sinh công cơ học\nNhững khẳng định đúng trong các khẳng định trên là",
+      "options": { "A": "(1), (2)", "B": "(1), (3)", "C": "(1), (2), (3)", "D": "(2), (3), (4)" },
+      "answer": "D",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 150,
+      "question": "ATP là một hợp chất cao năng, năng lượng của ATP tích lũy chủ yếu ở",
+      "options": {
+        "A": "cả 3 nhóm phosphate.",
+        "B": "2 liên kết phosphate gần phân tử đường.",
+        "C": "2 liên kết giữa 2 nhóm phosphate ở ngoài cùng.",
+        "D": "chỉ 1 liên kết phosphate ngoài cùng."
+      },
+      "answer": "C",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 151,
+      "question": "Hoạt động nào sau đây không cần năng lượng cung cấp từ ATP?",
+      "options": {
+        "A": "Sinh trưởng ở cây xanh.",
+        "B": "Sự khuếch tán chất tan qua màng tế bào.",
+        "C": "Sự co cơ ở động vật.",
+        "D": "Sự vận chuyển chủ động các chất qua màng sinh chất."
+      },
+      "answer": "B",
+      "category": "ENZYME – ATP",
+      "explanation": "Khuếch tán là vận chuyển thụ động, đi từ nơi nồng độ cao đến nơi nồng độ thấp."
+    },
+    {
+      "id": 152,
+      "question": "Cây xanh có khả năng tổng hợp chất hữu cơ từ CO₂ và H₂O dưới tác dụng của năng lượng ánh sáng. Quá trình chuyển hóa năng lượng kèm theo quá trình này là",
+      "options": {
+        "A": "chuyển hóa từ hóa năng sang quang năng.",
+        "B": "chuyển hóa từ quang năng sang hóa năng.",
+        "C": "chuyển hóa từ nhiệt năng sang quang năng.",
+        "D": "chuyển hóa từ hóa năng sang nhiệt năng."
+      },
+      "answer": "B",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 153,
+      "question": "ATP được coi là “đồng tiền năng lượng của tế bào” vì:\n(1) ATP là một hợp chất cao năng\n(2) ATP dễ dàng truyền năng lượng cho các hợp chất khác thông qua việc chuyển nhóm phosphate cuối cùng cho các chất đó để tạo thành ADP\n(3) ATP được sử dụng trong mọi hoạt động sống cần tiêu tốn năng lượng của tế bào\n(4) Mọi chất hữu cơ trải qua quá trình oxi hóa trong tế bào đều sinh ra ATP\nNhững giải thích đúng trong các giải thích trên là",
+      "options": { "A": "(1), (2), (3)", "B": "(3), (4)", "C": "(2), (3), (4)", "D": "(1), (2), (3), (4)" },
+      "answer": "A",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 154,
+      "question": "Nghiên cứu một số hoạt động sau:\n(1) Tổng hợp protein\n(2) Tế bào thận vận chuyển chủ động ure và glucose qua màng\n(3) Tim co bóp đẩy máu chảy vào động mạch\n(4) Vận động viên đang nâng quả tạ\n(5) Vận chuyển nước qua màng sinh chất\nTrong các hoạt động trên, có bao nhiêu hoạt động tiêu tốn nhiều năng lượng ATP?",
+      "options": { "A": "2", "B": "3", "C": "4", "D": "5" },
+      "answer": "C",
+      "category": "ENZYME – ATP",
+      "explanation": "(5) vận chuyển nước là thẩm thấu, không tiêu tốn ATP."
+    },
+    {
+      "id": 155,
+      "question": "Một trong những cơ chế tự điều chỉnh quá trình chuyển hoá của tế bào là",
+      "options": {
+        "A": "xuất hiện triệu chứng bệnh lí trong tế bào.",
+        "B": "điều chỉnh nhiệt độ của tế bào.",
+        "C": "điều chỉnh nồng độ các chất trong tế bào.",
+        "D": "điều hoà bằng ức chế ngược."
+      },
+      "answer": "D",
+      "category": "ENZYME – ATP"
+    },
+    {
+      "id": 156,
+      "type": "truefalse",
+      "question": "Khi nói về quá trình chuyển hóa giữa ATP và ADP",
+      "category": "ĐÚNG – SAI: ENZYME – ATP",
+      "statements": [
+        { "key": "a", "text": "Năng lượng dùng để tổng hợp ATP được lấy từ quá trình dị hóa.", "answer": true },
+        { "key": "b", "text": "Quá trình hình thành ATP là quá trình dị hóa.", "answer": false, "explanation": "Hình thành ATP là quá trình đồng hoá." },
+        { "key": "c", "text": "Khi phân hủy ATP năng lượng được giải phóng dùng cho đồng hóa hoặc các hoạt động sống tế bào.", "answer": true },
+        { "key": "d", "text": "Quá trình chuyển hóa ATP thành ADP là quá trình đồng hóa.", "answer": false, "explanation": "Đó là quá trình dị hoá." }
+      ]
+    },
+    {
+      "id": 157,
+      "type": "truefalse",
+      "question": "Khi nói về trung tâm hoạt động của enzyme",
+      "category": "ĐÚNG – SAI: ENZYME – ATP",
+      "statements": [
+        { "key": "a", "text": "Là nơi liên kết chặt chẽ, cố định với cơ chất.", "answer": false, "explanation": "Liên kết chỉ mang tính tạm thời." },
+        { "key": "b", "text": "Là chỗ lõm hoặc khe hở trên bề mặt enzyme.", "answer": true },
+        { "key": "c", "text": "Có cấu hình không gian tương thích với cơ chất.", "answer": true },
+        { "key": "d", "text": "Mọi enzyme đều có trung tâm hoạt động giống nhau.", "answer": false, "explanation": "Trung tâm hoạt động của mỗi enzyme là khác nhau." }
+      ]
+    },
+    {
+      "id": 158,
+      "type": "truefalse",
+      "question": "Dựa vào đồ thị trong sách thể hiện tốc độ phản ứng có xúc tác của enzyme pepsin (ở dạ dày) và trypsin (ở tuỵ) theo pH từ 0 đến 10",
+      "category": "ĐÚNG – SAI: ENZYME – ATP",
+      "statements": [
+        { "key": "a", "text": "pH lớn hơn 5 thì pepsin sẽ không hoạt động.", "answer": true },
+        { "key": "b", "text": "pH tối ưu của pepsin vào khoảng 2,0.", "answer": true },
+        { "key": "c", "text": "pH tối ưu của trypsin vào khoảng 7,0.", "answer": false, "explanation": "Theo đồ thị, pH tối ưu của trypsin vào khoảng 8,0." },
+        { "key": "d", "text": "Nếu tăng pH lên 3,0 tốc độ phản ứng do pepsin xúc tác tăng lên.", "answer": false, "explanation": "pH 3,0 đã vượt qua điểm tối ưu (2,0) nên tốc độ phản ứng giảm xuống." }
+      ]
+    },
+    {
+      "id": 159,
+      "type": "truefalse",
+      "question": "Dựa vào đồ thị trong sách về ảnh hưởng của nhiệt độ tới hoạt tính enzyme trypsin ở ruột bò và ruột cá tuyết Đại Tây Dương (nhiệt độ từ 20°C đến 42°C)",
+      "category": "ĐÚNG – SAI: ENZYME – ATP",
+      "statements": [
+        { "key": "a", "text": "Kết quả thí nghiệm cho thấy mỗi loại enzyme chỉ hoạt động hiệu quả trong một khoảng nhiệt độ nhất định.", "answer": true },
+        { "key": "b", "text": "Nhiệt độ tối ưu cho enzyme trypsin của cá tuyết là khoảng 25°C, của bò là 37°C.", "answer": true },
+        { "key": "c", "text": "Ở nhiệt độ từ 20°C – 25°C hoạt tính enzyme trypsin của cá tuyết luôn thấp hơn của bò.", "answer": false, "explanation": "Trong khoảng này hoạt tính trypsin của cá tuyết cao hơn của bò." },
+        { "key": "d", "text": "Nếu chuyển cá tuyết sang sống trong môi trường nước 37°C một thời gian, trypsin của cá tuyết sẽ tự biến đổi cấu trúc để có nhiệt độ tối ưu là 37°C.", "answer": false, "explanation": "Enzyme không tự biến đổi cấu trúc theo môi trường như vậy." }
+      ]
+    }
+  ]
+}
